@@ -175,7 +175,8 @@ export default function ContactSection() {
                                     src="https://www.google.com/maps?q=Rappstraße+7,+20146+Hamburg&output=embed"
                                     width="100%"
                                     height="300"
-                                    style={{ border: 0 }}
+                                    className="block h-full w-full"
+                                    style={{ border: 0, height: '100%' }}
                                     allowFullScreen
                                     referrerPolicy="no-referrer-when-downgrade"
                                     title="Praxis Rotherbaum - Rappstraße 7, 20146 Hamburg"
@@ -194,7 +195,8 @@ export default function ContactSection() {
                                     src="https://www.google.com/maps?q=Stresemannallee+118,+22529+Hamburg&output=embed"
                                     width="100%"
                                     height="300"
-                                    style={{ border: 0 }}
+                                    className="block h-full w-full"
+                                    style={{ border: 0, height: '100%' }}
                                     allowFullScreen
                                     referrerPolicy="no-referrer-when-downgrade"
                                     title="Praxis Eimsbüttel - Stresemannallee 118, 22529 Hamburg"
