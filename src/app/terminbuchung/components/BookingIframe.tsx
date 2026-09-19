@@ -1,23 +1,33 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
-import { ConversionFunnel, BookingTracking } from "@/lib/analytics-events";
+import { trackEvent } from "@/components/Analytics";
+import { attributionQueryString } from "@/lib/analytics-attribution";
+import { ANALYTICS_CONSENT_EVENT, getAnalyticsConsent } from "@/lib/analytics-consent";
 
 export default function BookingIframe() {
   const [iframeLoaded, setIframeLoaded] = useState(false);
   const [iframeHeight, setIframeHeight] = useState<number>(900);
   const [hasScrolledToIframe, setHasScrolledToIframe] = useState(false);
+  const [iframeSrc, setIframeSrc] = useState("https://lucar.app/booking/osteopathie-alsen?embed=true");
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const pageLoadTime = useRef<number>(Date.now());
+  const completedBookings = useRef(new Set<string>());
 
-  // Track booking interface open
   useEffect(() => {
-    ConversionFunnel.openedBookingInterface();
+    const updateSource = () => {
+      const attribution = getAnalyticsConsent() === 'granted' ? attributionQueryString() : '';
+      setIframeSrc(`https://lucar.app/booking/osteopathie-alsen?embed=true${attribution ? `&${attribution}` : ''}`);
+    };
+    updateSource();
+    window.addEventListener(ANALYTICS_CONSENT_EVENT, updateSource);
+    return () => window.removeEventListener(ANALYTICS_CONSENT_EVENT, updateSource);
   }, []);
 
   // Listen for postMessage from Lucar (resize + booking events)
   useEffect(() => {
     const handleMessage = (event: MessageEvent) => {
       if (event.origin !== 'https://lucar.app') return;
+      if (event.source !== iframeRef.current?.contentWindow) return;
       if (!event.data || typeof event.data !== 'object') return;
 
       switch (event.data.type) {
@@ -26,8 +36,25 @@ export default function BookingIframe() {
             setIframeHeight(Math.ceil(event.data.height));
           }
           break;
+        case 'lucar:slot_selected':
+          trackEvent('booking_slot_selected');
+          break;
+        case 'lucar:form_started':
+          trackEvent('booking_form_started');
+          break;
+        case 'lucar:booking_failed':
+          trackEvent('booking_failed');
+          break;
         case 'lucar:booking_completed':
-          BookingTracking.bookingCompleted(event.data);
+          // Use the appointment id only locally to suppress duplicate messages.
+          // It is deliberately never sent to analytics.
+          const dedupeKey = typeof event.data.appointmentId === 'string'
+            ? event.data.appointmentId
+            : `completion-${Date.now()}`;
+          if (!completedBookings.current.has(dedupeKey)) {
+            completedBookings.current.add(dedupeKey);
+            trackEvent('booking_completed');
+          }
           break;
       }
     };
@@ -45,7 +72,7 @@ export default function BookingIframe() {
         entries.forEach((entry) => {
           if (entry.isIntersecting && !hasScrolledToIframe) {
             setHasScrolledToIframe(true);
-            BookingTracking.scrolledToIframe();
+            trackEvent('booking_calendar_viewed');
           }
         });
       },
@@ -56,32 +83,11 @@ export default function BookingIframe() {
     return () => observer.disconnect();
   }, [hasScrolledToIframe]);
 
-  // Track significant time spent on page
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      const timeSpentSeconds = Math.floor((Date.now() - pageLoadTime.current) / 1000);
-      BookingTracking.significantTimeSpent(timeSpentSeconds);
-    }, 60000);
-
-    return () => clearTimeout(timer);
-  }, []);
-
-  // Track exit behavior
-  useEffect(() => {
-    const handleBeforeUnload = () => {
-      const timeOnPageSeconds = Math.floor((Date.now() - pageLoadTime.current) / 1000);
-      BookingTracking.exitedBookingPage(timeOnPageSeconds, hasScrolledToIframe);
-    };
-
-    window.addEventListener('beforeunload', handleBeforeUnload);
-    return () => window.removeEventListener('beforeunload', handleBeforeUnload);
-  }, [hasScrolledToIframe]);
-
   // Handle iframe load
   const handleIframeLoad = () => {
     const loadTime = Date.now() - pageLoadTime.current;
     setIframeLoaded(true);
-    BookingTracking.iframeLoaded(loadTime);
+    trackEvent('booking_calendar_loaded', { load_time_ms: loadTime });
   };
 
   return (
@@ -96,7 +102,7 @@ export default function BookingIframe() {
       )}
       <iframe
         ref={iframeRef}
-        src="https://lucar.app/booking/osteopathie-alsen?embed=true"
+        src={iframeSrc}
         width="100%"
         height={iframeHeight}
         style={{ minHeight: '700px', border: 'none' }}

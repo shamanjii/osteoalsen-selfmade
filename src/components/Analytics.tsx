@@ -1,175 +1,99 @@
 'use client';
 
-import Script from 'next/script';
-import { usePathname, useSearchParams } from 'next/navigation';
-import { useEffect, Suspense, useState } from 'react';
-import PostHogProvider from './PostHogProvider';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import {
+  ANALYTICS_CONSENT_EVENT,
+  AnalyticsConsent,
+  getAnalyticsConsent,
+  setAnalyticsConsent,
+} from '@/lib/analytics-consent';
 
-declare global {
-  interface Window {
-    dataLayer: Record<string, unknown>[];
-  }
-}
-
-const GTM_ID = 'GTM-NRHDBZ59';
-
-function AnalyticsInner() {
+export default function Analytics() {
   const pathname = usePathname();
-  const searchParams = useSearchParams();
-  const [isMounted, setIsMounted] = useState(false);
+  const [consent, setConsent] = useState<AnalyticsConsent>(null);
+  const [showSettings, setShowSettings] = useState(false);
+  const lastPage = useRef<string | null>(null);
 
-  // Ensure we're mounted before accessing search params
   useEffect(() => {
-    setIsMounted(true);
+    setConsent(getAnalyticsConsent());
+    const onConsent = (event: Event) => setConsent(event instanceof CustomEvent ? event.detail : getAnalyticsConsent());
+    const onOpen = () => setShowSettings(true);
+    window.addEventListener(ANALYTICS_CONSENT_EVENT, onConsent);
+    window.addEventListener('osteoalsen:open-privacy-settings', onOpen);
+    return () => {
+      window.removeEventListener(ANALYTICS_CONSENT_EVENT, onConsent);
+      window.removeEventListener('osteoalsen:open-privacy-settings', onOpen);
+    };
   }, []);
 
   useEffect(() => {
-    if (!isMounted || typeof window === 'undefined') return;
+    if (consent !== 'granted' || lastPage.current === pathname) return;
+    lastPage.current = pathname;
+    import('@/lib/posthog').then(({ trackPageView }) => trackPageView());
+  }, [consent, pathname]);
 
-    // Defer analytics to avoid blocking hydration
-    const trackPage = () => {
-      try {
-        const url = pathname + (searchParams?.toString() ? `?${searchParams.toString()}` : '');
-
-        // Push page view event to dataLayer for GTM (only if dataLayer exists)
-        if (window.dataLayer) {
-          window.dataLayer.push({
-            event: 'page_view',
-            page_location: url,
-            page_title: document.title,
-          });
-        }
-
-        // Track page view for monitoring
-        import('@/lib/monitoring').then(({ monitoring }) => {
-          monitoring.logPageView(url, document.referrer);
-        }).catch(() => {
-          // Monitoring not critical, fail silently
-        });
-      } catch (error) {
-        // Analytics not critical - fail silently
-        if (process.env.NODE_ENV === 'development') {
-          console.error('Analytics tracking error:', error);
-        }
-      }
+  useEffect(() => {
+    if (consent !== 'granted') return;
+    const onClick = (event: MouseEvent) => {
+      const anchor = (event.target as Element | null)?.closest('a');
+      if (!anchor) return;
+      const href = anchor.getAttribute('href') || '';
+      let eventName: string | null = null;
+      if (href.startsWith('tel:')) eventName = 'phone_clicked';
+      else if (href.startsWith('mailto:')) eventName = 'email_clicked';
+      else if (href.includes('/terminbuchung') || href === '#booking-iframe') eventName = 'booking_cta_clicked';
+      if (!eventName) return;
+      import('@/lib/posthog').then(({ trackEvent }) => trackEvent(eventName!, {
+        cta_location: anchor.dataset.analyticsLocation || window.location.pathname,
+      }));
     };
+    document.addEventListener('click', onClick, { capture: true });
+    return () => document.removeEventListener('click', onClick, { capture: true });
+  }, [consent]);
 
-    // Use requestIdleCallback if available, otherwise setTimeout
-    if (typeof requestIdleCallback !== 'undefined') {
-      requestIdleCallback(trackPage);
-    } else {
-      setTimeout(trackPage, 0);
-    }
-  }, [pathname, searchParams, isMounted]);
+  const choose = useCallback((value: Exclude<AnalyticsConsent, null>) => {
+    setAnalyticsConsent(value);
+    setConsent(value);
+    setShowSettings(false);
+    if (value === 'denied') import('@/lib/posthog').then(({ disablePostHog }) => disablePostHog());
+  }, []);
 
-  return null;
-}
-
-// Separate component that doesn't depend on useSearchParams for initial render
-function GTMScripts() {
+  const open = consent === null || showSettings;
   return (
     <>
-      {/* Google Tag Manager - Single source of truth */}
-      <Script
-        id="google-tag-manager"
-        strategy="afterInteractive"
-        dangerouslySetInnerHTML={{
-          __html: `
-            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-            })(window,document,'script','dataLayer','${GTM_ID}');
-          `,
-        }}
-      />
-
-      {/* GTM noscript fallback */}
-      <noscript>
-        <iframe
-          src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-          height="0"
-          width="0"
-          style={{ display: 'none', visibility: 'hidden' }}
-        />
-      </noscript>
+      {open && (
+        <div className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-w-3xl rounded-2xl border border-slate-300 bg-white p-5 shadow-2xl sm:p-6" role="dialog" aria-label="Datenschutz-Einstellungen">
+          <p className="font-epilogue text-lg font-semibold text-slate-900">Reichweitenmessung erlauben?</p>
+          <p className="mt-2 text-sm leading-6 text-slate-700">
+            Mit Ihrer Einwilligung messen wir über PostHog, welche Seiten und Quellen zu einer Terminbuchung führen. Wir erfassen dabei keine Angaben aus dem Buchungsformular, Beschwerden, Namen oder Kontaktdaten. Sie können Ihre Auswahl jederzeit ändern.{' '}
+            <Link href="/datenschutz/" className="underline">Mehr erfahren</Link>
+          </p>
+          <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:justify-end">
+            <button type="button" onClick={() => choose('denied')} className="rounded-lg border border-slate-400 px-5 py-3 font-medium text-slate-800 hover:bg-slate-100">Ablehnen</button>
+            <button type="button" onClick={() => choose('granted')} className="rounded-lg bg-slate-900 px-5 py-3 font-medium text-white hover:bg-slate-700">Analyse erlauben</button>
+          </div>
+        </div>
+      )}
+      {!open && (
+        <button type="button" onClick={() => setShowSettings(true)} className="fixed bottom-2 left-2 z-[90] rounded bg-white/90 px-2 py-1 text-xs text-slate-600 shadow hover:text-slate-900">
+          Datenschutz-Einstellungen
+        </button>
+      )}
     </>
   );
 }
 
-export default function Analytics() {
-  return (
-    <>
-      {/* GTM scripts load independently without Suspense to avoid blocking render */}
-      <GTMScripts />
-
-      {/* Analytics tracking wrapped in Suspense to handle useSearchParams */}
-      <Suspense fallback={null}>
-        <AnalyticsInner />
-        <PostHogProvider />
-      </Suspense>
-    </>
-  );
-}
-
-// Utility functions for tracking events via GTM dataLayer AND PostHog
 export const trackEvent = (eventName: string, parameters?: Record<string, unknown>) => {
-  if (typeof window !== 'undefined') {
-    // Track in GTM
-    if (window.dataLayer) {
-      window.dataLayer.push({
-        event: eventName,
-        ...parameters,
-      });
-    }
-
-    // Track in PostHog
-    import('@/lib/posthog').then(({ trackEvent: phTrackEvent }) => {
-      phTrackEvent(eventName, parameters);
-    }).catch(() => {
-      // PostHog not critical, fail silently
-    });
-  }
+  if (typeof window === 'undefined') return;
+  import('@/lib/posthog').then(({ trackEvent: capture }) => capture(eventName, parameters));
 };
 
-export const trackConversion = (conversionName: string, value?: number) => {
-  if (typeof window !== 'undefined') {
-    // Track in GTM
-    if (window.dataLayer) {
-      window.dataLayer.push({
-        event: 'conversion',
-        conversion_name: conversionName,
-        conversion_value: value || 1,
-      });
-    }
+export const trackConversion = (name: string, value?: number) =>
+  trackEvent('conversion', { conversion_name: name, conversion_value: value || 1 });
 
-    // Track in PostHog
-    import('@/lib/posthog').then(({ trackEvent: phTrackEvent }) => {
-      phTrackEvent('conversion', {
-        conversion_name: conversionName,
-        conversion_value: value || 1,
-      });
-    }).catch(() => {
-      // PostHog not critical, fail silently
-    });
-  }
-};
+export const trackAppointmentClick = (source: string) =>
+  trackEvent('booking_cta_clicked', { cta_location: source });
 
-// Track appointment bookings
-export const trackAppointmentClick = (source: string) => {
-  trackEvent('appointment_click', {
-    event_category: 'engagement',
-    event_label: source,
-    event_source: source,
-  });
-};
-
-// Track contact form interactions
-export const trackContactFormSubmit = () => {
-  trackEvent('contact_form_submit', {
-    event_category: 'conversion',
-    event_label: 'contact_form',
-  });
-
-  trackConversion('contact_form_submission');
-};
+export const trackContactFormSubmit = () => trackEvent('contact_form_submitted');

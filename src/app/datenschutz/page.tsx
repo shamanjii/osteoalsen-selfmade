@@ -174,10 +174,10 @@ export default function DatenschutzPage() {
             </h2>
 
             <p className="text-slate-700 leading-relaxed mb-4">
-              Wir verwenden auf unserer Website nur Cookies, die für den
-              Betrieb der Seite notwendig sind. Diese Cookies speichern keine
-              personenbezogenen Daten und dienen lediglich der Funktionalität
-              der Website.
+              Ihre Auswahl zur Reichweitenmessung speichern wir lokal in Ihrem
+              Browser. Ohne Ihre Einwilligung wird PostHog nicht geladen und es
+              werden keine Analyse-Cookies oder vergleichbare Analyse-Speicher
+              gesetzt.
             </p>
 
             <p className="text-slate-700 font-semibold mb-3">
@@ -185,46 +185,57 @@ export default function DatenschutzPage() {
             </p>
             <ul className="list-disc list-inside space-y-2 text-slate-700 ml-4">
               <li>
-                <strong>Technisch notwendige Cookies:</strong> Diese Cookies
-                sind für die Grundfunktionen der Website erforderlich
+                <strong>Datenschutz-Einstellung:</strong> Speichert, ob Sie der
+                Reichweitenmessung zugestimmt oder sie abgelehnt haben
               </li>
               <li>
-                <strong>Session-Cookies:</strong> Werden automatisch gelöscht,
-                wenn Sie Ihren Browser schließen
+                <strong>Zuordnung innerhalb einer Sitzung:</strong> Nach Ihrer
+                Einwilligung werden Einstiegsseite und Quelle im Sitzungsspeicher
+                abgelegt und beim Schließen des Tabs beziehungsweise Browsers gelöscht
               </li>
             </ul>
           </section>
 
-          {/* 4. Google Analytics */}
+          {/* 4. PostHog */}
           <section className="bg-white border border-slate-200 rounded-lg p-6 mb-8">
             <h2 className="text-2xl font-semibold text-slate-900 mb-6 pb-3 border-b-2 border-slate-200 font-epilogue">
-              4. Google Analytics (falls verwendet)
+              4. Reichweitenmessung mit PostHog
             </h2>
 
             <p className="text-slate-700 leading-relaxed mb-4">
-              Unsere Website nutzt eventuell Google Analytics, einen
-              Webanalysedienst der Google LLC („Google"). Google Analytics
-              verwendet „Cookies", Textdateien, die auf Ihrem Computer
-              gespeichert werden und die eine Analyse der Benutzung der Website
-              durch Sie ermöglichen.
+              Wenn Sie ausdrücklich einwilligen, verwenden wir PostHog zur
+              Reichweiten- und Konversionsmessung. Die Datenverarbeitung erfolgt
+              auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO. Die konfigurierte
+              PostHog-Instanz nutzt die europäische Infrastruktur des Anbieters.
             </p>
 
             <p className="text-slate-700 leading-relaxed mb-4">
-              Die durch den Cookie erzeugten Informationen über Ihre Benutzung
-              dieser Website werden in der Regel an einen Server von Google in
-              den USA übertragen und dort gespeichert.
+              Erfasst werden aufgerufene Seite, erste Einstiegsseite, technische
+              Verweisquelle, vorhandene UTM-Kampagnenparameter sowie die
+              anonymen Schritte im Buchungsablauf: Aufruf des Kalenders,
+              Terminauswahl, Formularbeginn, Fehler und bestätigter Abschluss.
+              PostHog erzeugt dabei eine pseudonyme Gerätekennung und verarbeitet
+              technische Angaben wie Browser- und Gerätetyp. Die Nutzung der
+              IP-Adresse zur Standortbestimmung ist in unserer Konfiguration
+              deaktiviert; es werden keine Nutzerprofile angelegt.
+              Angaben aus dem Buchungsformular, Name, Kontaktdaten,
+              Behandlungsanlass, Leistungsname, Terminzeit und Termin-ID werden
+              nicht an PostHog übermittelt. Automatische Klickerfassung und
+              Sitzungsaufzeichnungen sind deaktiviert.
             </p>
 
             <div className="bg-blue-50 border border-blue-200 p-6 rounded-lg">
-              <h3 className="text-lg font-semibold text-blue-900 mb-3 flex items-center gap-2 font-epilogue">
-                🔒 IP-Anonymisierung
+              <h3 className="text-lg font-semibold text-blue-900 mb-3 font-epilogue">
+                Einwilligung widerrufen
               </h3>
-              <p className="text-blue-900">
-                Google Analytics wird ausschließlich mit aktivierter
-                IP-Anonymisierung verwendet. Das bedeutet, dass Ihre IP-Adresse
-                innerhalb der Europäischen Union gekürzt und anonymisiert wird,
-                bevor sie an die USA übermittelt wird.
+              <p className="text-blue-900 mb-3">
+                Sie können Ihre Auswahl jederzeit über „Datenschutz-Einstellungen“
+                unten links ändern. Der Widerruf berührt die Rechtmäßigkeit der
+                bis dahin erfolgten Verarbeitung nicht.
               </p>
+              <a href="https://posthog.com/privacy" rel="noopener noreferrer" target="_blank" className="text-blue-900 underline">
+                Datenschutzhinweise von PostHog
+              </a>
             </div>
           </section>
 

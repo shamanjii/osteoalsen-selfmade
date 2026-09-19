@@ -38,13 +38,6 @@ export default function FloatingBookingButton() {
     };
   }, [toggleVisibility, isMounted]);
 
-  // Navigate to booking page
-  const handleClick = useCallback(() => {
-    if (typeof window !== 'undefined') {
-      window.location.href = '/terminbuchung';
-    }
-  }, []);
-
   return (
     <div
       className={`fixed bottom-8 right-8 z-50 transition-all duration-500 ease-out floating-booking-mobile ${
@@ -53,8 +46,9 @@ export default function FloatingBookingButton() {
           : 'opacity-0 translate-y-4 pointer-events-none'
       }`}
     >
-      <button
-        onClick={handleClick}
+      <a
+        href="/terminbuchung/"
+        data-analytics-location="floating_booking_button"
         className="group relative bg-gradient-to-r from-slate-900 to-slate-700 hover:from-slate-800 hover:to-slate-600 text-white px-6 py-4 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 hover:-translate-y-1 transition-all duration-300 ease-out overflow-hidden animate-pulse-slow"
         aria-label="Termin vereinbaren"
       >
@@ -66,7 +60,7 @@ export default function FloatingBookingButton() {
           <span className="text-xl">📅</span>
           <span className="font-semibold text-sm whitespace-nowrap">Termin vereinbaren</span>
         </div>
-      </button>
+      </a>
     </div>
   );
 }

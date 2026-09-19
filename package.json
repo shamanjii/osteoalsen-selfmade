@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "npx serve out",
     "lint": "eslint",
-    "analytics:posthog": "npx tsx scripts/posthog-analytics.ts"
+    "analytics:posthog": "npx tsx scripts/posthog-analytics.ts",
+    "analytics:health": "node scripts/check-analytics-health.mjs"
   },
   "dependencies": {
     "@types/lodash.throttle": "^4.1.9",

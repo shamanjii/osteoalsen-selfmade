@@ -1,97 +1,65 @@
-/**
- * PostHog Analytics Configuration
- *
- * Provides PostHog client initialization and utility functions
- * for tracking user behavior, conversions, and SEO metrics.
- */
-
 import posthog from 'posthog-js';
+import { getOrCreateAttribution } from './analytics-attribution';
+import { getAnalyticsConsent } from './analytics-consent';
 
-// Initialize PostHog client (only runs on client-side)
-export function initPostHog() {
-  if (typeof window === 'undefined') return;
+let initializing: Promise<boolean> | null = null;
 
-  const posthogKey = process.env.NEXT_PUBLIC_POSTHOG_KEY;
-  const posthogHost = process.env.NEXT_PUBLIC_POSTHOG_HOST;
-
-  if (!posthogKey || !posthogHost) {
-    console.warn('PostHog keys not configured');
-    return;
+export function initPostHog(): Promise<boolean> {
+  if (typeof window === 'undefined' || getAnalyticsConsent() !== 'granted') return Promise.resolve(false);
+  if (posthog.__loaded) {
+    posthog.opt_in_capturing({ captureEventName: false });
+    return Promise.resolve(true);
   }
+  if (initializing) return initializing;
 
-  if (!posthog.__loaded) {
-    posthog.init(posthogKey, {
-      api_host: posthogHost,
-      person_profiles: 'identified_only', // GDPR-friendly: only track identified users
-      capture_pageview: false, // We'll handle pageviews manually
-      capture_pageleave: true, // Track exit intent
-      autocapture: {
-        dom_event_allowlist: ['click'], // Only capture clicks
-        url_allowlist: [/osteoalsen\.de/], // Only our domain
-        element_allowlist: ['button', 'a'], // Only buttons and links
-      },
-      session_recording: {
-        maskAllInputs: true, // Privacy: mask all input fields
-        maskTextSelector: '[data-sensitive]', // Mask sensitive elements
-      },
-      loaded: (posthogInstance) => {
-        if (process.env.NODE_ENV === 'development') {
-          console.log('PostHog loaded', posthogInstance);
-        }
-      },
+  initializing = new Promise((resolve) => {
+    const key = process.env.NEXT_PUBLIC_POSTHOG_KEY;
+    const host = process.env.NEXT_PUBLIC_POSTHOG_HOST;
+    if (!key || !host) {
+      if (process.env.NODE_ENV === 'development') console.warn('PostHog is not configured');
+      resolve(false);
+      return;
+    }
+    posthog.init(key, {
+      api_host: host,
+      person_profiles: 'never',
+      ip: false,
+      persistence: 'localStorage+cookie',
+      capture_pageview: false,
+      capture_pageleave: false,
+      autocapture: false,
+      disable_session_recording: true,
+      disable_surveys: true,
+      disable_external_dependency_loading: true,
+      capture_performance: false,
+      capture_dead_clicks: false,
+      capture_heatmaps: false,
+      capture_exceptions: false,
+      advanced_disable_flags: true,
+      opt_out_persistence_by_default: true,
+      loaded: () => resolve(true),
     });
-  }
+  });
+  return initializing;
 }
 
-// Track custom events
-export function trackEvent(
-  eventName: string,
-  properties?: Record<string, unknown>
-): void {
-  if (typeof window === 'undefined') return;
-
+export async function trackEvent(eventName: string, properties?: Record<string, unknown>) {
+  if (getAnalyticsConsent() !== 'granted' || !(await initPostHog())) return;
   posthog.capture(eventName, {
-    timestamp: new Date().toISOString(),
+    ...getOrCreateAttribution(),
+    page_path: window.location.pathname,
     ...properties,
   });
 }
 
-// Track page views with metadata
-export function trackPageView(url: string, referrer?: string): void {
-  if (typeof window === 'undefined') return;
-
-  posthog.capture('$pageview', {
-    $current_url: url,
-    $referrer: referrer || document.referrer,
-    page_title: document.title,
-  });
+export function trackPageView() {
+  return trackEvent('$pageview', { $current_url: window.location.href, page_title: document.title });
 }
 
-// Identify users (for authenticated sessions)
-export function identifyUser(
-  userId: string,
-  properties?: Record<string, unknown>
-): void {
-  if (typeof window === 'undefined') return;
-
-  posthog.identify(userId, properties);
-}
-
-// Reset user identity (on logout)
-export function resetUser(): void {
-  if (typeof window === 'undefined') return;
-
+export function disablePostHog() {
+  if (!posthog.__loaded) return;
+  posthog.opt_out_capturing();
   posthog.reset();
 }
 
-// Feature flags
-export function isFeatureEnabled(flag: string): boolean {
-  if (typeof window === 'undefined') return false;
-
-  return posthog.isFeatureEnabled(flag) ?? false;
-}
-
-// Get PostHog instance
-export function getPostHog() {
-  return posthog;
-}
+export function getPostHog() { return posthog; }

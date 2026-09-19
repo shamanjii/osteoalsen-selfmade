@@ -4,6 +4,7 @@ import "./globals.css";
 import { LocalBusinessStructuredData, WebsiteStructuredData } from "@/components/StructuredData";
 import { RootErrorBoundary } from "@/components/RootErrorBoundary";
 import ChatbotWidget from "@/components/ChatbotWidget";
+import Analytics from "@/components/Analytics";
 
 const epilogue = Epilogue({
   variable: "--font-epilogue",
@@ -138,6 +139,7 @@ export default function RootLayout({
           />
           {children}
           <ChatbotWidget />
+          <Analytics />
         </RootErrorBoundary>
       </body>
     </html>

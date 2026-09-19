@@ -1,0 +1,1522 @@
+{
+  "generated": "2026-09-19T10:06:34.394Z",
+  "site": "https://www.osteoalsen.de/",
+  "periods": {
+    "current28": [
+      "2026-08-20",
+      "2026-09-16"
+    ],
+    "previous28": [
+      "2026-07-23",
+      "2026-08-19"
+    ],
+    "current90": [
+      "2026-06-19",
+      "2026-09-16"
+    ],
+    "previous90": [
+      "2026-03-21",
+      "2026-06-18"
+    ],
+    "yearAgo28": [
+      "2025-08-20",
+      "2025-09-16"
+    ]
+  },
+  "method": {
+    "type": "web",
+    "dataState": "final",
+    "latestFinalDate": "2026-09-16",
+    "note": "Property totals and page totals use different aggregation. Query rows omit anonymized queries. No patient data queried."
+  },
+  "gsc": {
+    "current28": {
+      "total": {
+        "rows": [
+          {
+            "clicks": 17020,
+            "impressions": 1106361,
+            "ctr": 0.015383767142912666,
+            "position": 7.101143297712049
+          }
+        ],
+        "responseAggregationType": "byProperty"
+      },
+      "topPages": [
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/rueckenschmerzen-verdauung-radix-mesenterii/"
+          ],
+          "clicks": 3501,
+          "impressions": 147432,
+          "ctr": 0.02374654077812144,
+          "position": 4.9770131314775625
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/vagusnerv-aktivieren-stress-uebungen/"
+          ],
+          "clicks": 3048,
+          "impressions": 93362,
+          "ctr": 0.03264711552880187,
+          "position": 6.457338103296845
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/hws-blockierung-nacken-verspannung/"
+          ],
+          "clicks": 2123,
+          "impressions": 213480,
+          "ctr": 0.009944725501217912,
+          "position": 7.705400974330148
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/kopfschmerzen-trigeminus-ursache/"
+          ],
+          "clicks": 1385,
+          "impressions": 98583,
+          "ctr": 0.01404907539839526,
+          "position": 6.636103587839688
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/hws-syndrom-symptome-behandlung/"
+          ],
+          "clicks": 1347,
+          "impressions": 186167,
+          "ctr": 0.007235439148721309,
+          "position": 7.528713466940973
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/reizdarm-rueckenschmerzen-darm-ruecken-zusammenhang/"
+          ],
+          "clicks": 978,
+          "impressions": 44982,
+          "ctr": 0.02174203014539149,
+          "position": 5.850673602774443
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/kniearthrose-ohne-op-behandeln/"
+          ],
+          "clicks": 910,
+          "impressions": 37747,
+          "ctr": 0.02410787612260577,
+          "position": 5.901290168755133
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/isg-blockierung-teufelskreis/"
+          ],
+          "clicks": 638,
+          "impressions": 31692,
+          "ctr": 0.02013126341032437,
+          "position": 11.368673482266818
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/schulter-impingement-rotatorenmanschette-uebungen/"
+          ],
+          "clicks": 550,
+          "impressions": 40133,
+          "ctr": 0.013704432761069444,
+          "position": 7.84969974833678
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/zwerchfell-osteopathie-atmung-verdauung/"
+          ],
+          "clicks": 529,
+          "impressions": 38234,
+          "ctr": 0.013835852905790657,
+          "position": 7.280509494167495
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/schleudertrauma-spaetfolgen-langfristig-behandeln/"
+          ],
+          "clicks": 521,
+          "impressions": 34261,
+          "ctr": 0.015206794897988967,
+          "position": 6.978225971220922
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/nackenschmerzen-schwindel-hws-vagus/"
+          ],
+          "clicks": 309,
+          "impressions": 57076,
+          "ctr": 0.005413834185997617,
+          "position": 8.038510056766416
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/kreuzbeinschmerzen-beckenstellung-rumpfstabilitaet/"
+          ],
+          "clicks": 151,
+          "impressions": 14925,
+          "ctr": 0.010117252931323283,
+          "position": 7.756448911222781
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/hueftschmerzen-hueftarthrose-ohne-op-behandeln/"
+          ],
+          "clicks": 128,
+          "impressions": 8120,
+          "ctr": 0.015763546798029555,
+          "position": 8.558004926108374
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/cmd-nackenschmerzen-kiefergelenk/"
+          ],
+          "clicks": 117,
+          "impressions": 12192,
+          "ctr": 0.009596456692913386,
+          "position": 6.19504593175853
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/viszerale-osteopathie/"
+          ],
+          "clicks": 117,
+          "impressions": 6997,
+          "ctr": 0.016721452050878948,
+          "position": 7.284121766471345
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/"
+          ],
+          "clicks": 112,
+          "impressions": 5973,
+          "ctr": 0.018751046375355768,
+          "position": 10.327975891511803
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/dehnen-rueckenschmerzen-mythos/"
+          ],
+          "clicks": 82,
+          "impressions": 4369,
+          "ctr": 0.018768596932936598,
+          "position": 6.354543373769741
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/nackenschmerzen/"
+          ],
+          "clicks": 60,
+          "impressions": 17388,
+          "ctr": 0.003450655624568668,
+          "position": 13.85219691741431
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/schulterschmerzen-frozen-shoulder-osteopathie-statt-op/"
+          ],
+          "clicks": 52,
+          "impressions": 2914,
+          "ctr": 0.017844886753603295,
+          "position": 6.224090597117365
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/burnout-ganzheitlich-behandeln-glymphatisches-system/"
+          ],
+          "clicks": 42,
+          "impressions": 2557,
+          "ctr": 0.016425498631208447,
+          "position": 7.052796245600313
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/chronische-kopfschmerzen-osteopathie-statt-tabletten/"
+          ],
+          "clicks": 42,
+          "impressions": 6621,
+          "ctr": 0.006343452650657001,
+          "position": 8.70895635100438
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/spannungskopfschmerzen-muskel-oder-hws/"
+          ],
+          "clicks": 40,
+          "impressions": 4596,
+          "ctr": 0.008703220191470844,
+          "position": 15.780026109660575
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/verdauungsbeschwerden/"
+          ],
+          "clicks": 34,
+          "impressions": 3377,
+          "ctr": 0.010068107787977496,
+          "position": 7.620965353864377
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/sportverletzung-schneller-zurueck-training/"
+          ],
+          "clicks": 30,
+          "impressions": 5568,
+          "ctr": 0.005387931034482759,
+          "position": 8.325431034482758
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/schreibtisch-fehler-rueckenschmerzen/"
+          ],
+          "clicks": 27,
+          "impressions": 1917,
+          "ctr": 0.014084507042253521,
+          "position": 6.404277516953574
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/arthrose-gelenkbeschwerden/"
+          ],
+          "clicks": 22,
+          "impressions": 3470,
+          "ctr": 0.006340057636887608,
+          "position": 8.105187319884728
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/migraene-ohne-aura-osteopathie/"
+          ],
+          "clicks": 18,
+          "impressions": 2413,
+          "ctr": 0.0074595938665561546,
+          "position": 8.250310816411107
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/stress-burnout/"
+          ],
+          "clicks": 16,
+          "impressions": 1075,
+          "ctr": 0.014883720930232559,
+          "position": 9.962790697674418
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/rueckenschmerzen-osteopathie-ganzheitliche-behandlung-hamburg/"
+          ],
+          "clicks": 14,
+          "impressions": 3631,
+          "ctr": 0.003855687138529331,
+          "position": 9.332415312586065
+        }
+      ],
+      "nonBlogPages": [
+        {
+          "keys": [
+            "https://www.osteoalsen.de/"
+          ],
+          "clicks": 112,
+          "impressions": 5973,
+          "ctr": 0.018751046375355768,
+          "position": 10.327975891511803
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/nackenschmerzen/"
+          ],
+          "clicks": 60,
+          "impressions": 17388,
+          "ctr": 0.003450655624568668,
+          "position": 13.85219691741431
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/verdauungsbeschwerden/"
+          ],
+          "clicks": 34,
+          "impressions": 3377,
+          "ctr": 0.010068107787977496,
+          "position": 7.620965353864377
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/arthrose-gelenkbeschwerden/"
+          ],
+          "clicks": 22,
+          "impressions": 3470,
+          "ctr": 0.006340057636887608,
+          "position": 8.105187319884728
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/stress-burnout/"
+          ],
+          "clicks": 16,
+          "impressions": 1075,
+          "ctr": 0.014883720930232559,
+          "position": 9.962790697674418
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/sportosteopathie/"
+          ],
+          "clicks": 13,
+          "impressions": 603,
+          "ctr": 0.02155887230514096,
+          "position": 12.218905472636816
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/kopfschmerzen-migraene/"
+          ],
+          "clicks": 12,
+          "impressions": 1881,
+          "ctr": 0.006379585326953748,
+          "position": 11.813397129186603
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/terminbuchung/"
+          ],
+          "clicks": 11,
+          "impressions": 281,
+          "ctr": 0.03914590747330961,
+          "position": 4.562277580071175
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/ueber-mich/"
+          ],
+          "clicks": 6,
+          "impressions": 271,
+          "ctr": 0.02214022140221402,
+          "position": 3.6568265682656826
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/wissen/"
+          ],
+          "clicks": 6,
+          "impressions": 1182,
+          "ctr": 0.005076142131979695,
+          "position": 12.79357021996616
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/rueckenschmerzen/"
+          ],
+          "clicks": 4,
+          "impressions": 1028,
+          "ctr": 0.0038910505836575876,
+          "position": 14.641050583657588
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/osteopathie-kosten-hamburg/"
+          ],
+          "clicks": 4,
+          "impressions": 2406,
+          "ctr": 0.0016625103906899418,
+          "position": 10.784704904405652
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/rueckenschmerzen-osteopathie-hamburg/"
+          ],
+          "clicks": 4,
+          "impressions": 448,
+          "ctr": 0.008928571428571428,
+          "position": 16.375
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/osteopathie-eimsbuettel/"
+          ],
+          "clicks": 2,
+          "impressions": 365,
+          "ctr": 0.005479452054794521,
+          "position": 7.413698630136986
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/"
+          ],
+          "clicks": 1,
+          "impressions": 257,
+          "ctr": 0.0038910505836575876,
+          "position": 5.4591439688715955
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/kraniosakrale-osteopathie/"
+          ],
+          "clicks": 1,
+          "impressions": 94,
+          "ctr": 0.010638297872340425,
+          "position": 15.085106382978724
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/nackenstarre.html"
+          ],
+          "clicks": 1,
+          "impressions": 1,
+          "ctr": 1,
+          "position": 1
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/faq/"
+          ],
+          "clicks": 1,
+          "impressions": 453,
+          "ctr": 0.002207505518763797,
+          "position": 5.410596026490066
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/terminbuchung"
+          ],
+          "clicks": 1,
+          "impressions": 52,
+          "ctr": 0.019230769230769232,
+          "position": 12.461538461538462
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/was-ist-osteopathie/"
+          ],
+          "clicks": 1,
+          "impressions": 2517,
+          "ctr": 0.0003972983710766786,
+          "position": 21.692093762415574
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/gelenk-und-wirbelsaeulenerkrankungen/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/kosten-ablauf/"
+          ],
+          "clicks": 0,
+          "impressions": 31,
+          "ctr": 0,
+          "position": 6.870967741935484
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/osteopath-hamburg/"
+          ],
+          "clicks": 0,
+          "impressions": 233,
+          "ctr": 0,
+          "position": 6.716738197424893
+        }
+      ],
+      "pageBuckets": {
+        "blogClicks": 16750,
+        "otherClicks": 312
+      },
+      "selectedQueries": [
+        {
+          "keys": [
+            "vagusnerv übungen"
+          ],
+          "clicks": 640,
+          "impressions": 4813,
+          "ctr": 0.1329731975898608,
+          "position": 2.093704550176605
+        },
+        {
+          "keys": [
+            "joshua alsen"
+          ],
+          "clicks": 24,
+          "impressions": 56,
+          "ctr": 0.42857142857142855,
+          "position": 1
+        },
+        {
+          "keys": [
+            "osteopathie hamburg"
+          ],
+          "clicks": 11,
+          "impressions": 1362,
+          "ctr": 0.008076358296622614,
+          "position": 9.929515418502202
+        },
+        {
+          "keys": [
+            "osteopathie alsen"
+          ],
+          "clicks": 9,
+          "impressions": 20,
+          "ctr": 0.45,
+          "position": 1
+        },
+        {
+          "keys": [
+            "osteopath hamburg"
+          ],
+          "clicks": 1,
+          "impressions": 428,
+          "ctr": 0.002336448598130841,
+          "position": 11.764018691588785
+        },
+        {
+          "keys": [
+            "hamburg osteopathie"
+          ],
+          "clicks": 0,
+          "impressions": 241,
+          "ctr": 0,
+          "position": 8.771784232365146
+        }
+      ],
+      "devices": {
+        "rows": [
+          {
+            "keys": [
+              "MOBILE"
+            ],
+            "clicks": 13574,
+            "impressions": 884958,
+            "ctr": 0.015338581040004158,
+            "position": 6.83551987777951
+          },
+          {
+            "keys": [
+              "DESKTOP"
+            ],
+            "clicks": 2779,
+            "impressions": 193935,
+            "ctr": 0.01432954340371774,
+            "position": 8.461541238043674
+          },
+          {
+            "keys": [
+              "TABLET"
+            ],
+            "clicks": 667,
+            "impressions": 27468,
+            "ctr": 0.024282801805737584,
+            "position": 6.05399009756808
+          }
+        ],
+        "responseAggregationType": "byProperty"
+      },
+      "topCountries": [
+        {
+          "keys": [
+            "deu"
+          ],
+          "clicks": 15572,
+          "impressions": 1018619,
+          "ctr": 0.015287364559270935,
+          "position": 6.9153491148309625
+        },
+        {
+          "keys": [
+            "aut"
+          ],
+          "clicks": 528,
+          "impressions": 26250,
+          "ctr": 0.020114285714285713,
+          "position": 7.8824
+        },
+        {
+          "keys": [
+            "che"
+          ],
+          "clicks": 355,
+          "impressions": 18906,
+          "ctr": 0.01877710779646673,
+          "position": 9.91722204591135
+        },
+        {
+          "keys": [
+            "ita"
+          ],
+          "clicks": 132,
+          "impressions": 5637,
+          "ctr": 0.023416711016498136,
+          "position": 6.313109810182722
+        },
+        {
+          "keys": [
+            "esp"
+          ],
+          "clicks": 49,
+          "impressions": 2602,
+          "ctr": 0.018831667947732514,
+          "position": 6.648731744811683
+        },
+        {
+          "keys": [
+            "fra"
+          ],
+          "clicks": 49,
+          "impressions": 2046,
+          "ctr": 0.023949169110459433,
+          "position": 6.905180840664712
+        }
+      ]
+    },
+    "previous28": {
+      "total": {
+        "rows": [
+          {
+            "clicks": 14971,
+            "impressions": 1067637,
+            "ctr": 0.014022556355765116,
+            "position": 7.081310407938279
+          }
+        ],
+        "responseAggregationType": "byProperty"
+      },
+      "topPages": [
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/rueckenschmerzen-verdauung-radix-mesenterii/"
+          ],
+          "clicks": 3158,
+          "impressions": 149168,
+          "ctr": 0.02117076048482248,
+          "position": 5.090220422610748
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/vagusnerv-aktivieren-stress-uebungen/"
+          ],
+          "clicks": 2527,
+          "impressions": 101710,
+          "ctr": 0.024845147969717825,
+          "position": 7.608789696195064
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/hws-blockierung-nacken-verspannung/"
+          ],
+          "clicks": 1674,
+          "impressions": 175970,
+          "ctr": 0.009512985167926351,
+          "position": 7.726243109620958
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/kopfschmerzen-trigeminus-ursache/"
+          ],
+          "clicks": 1343,
+          "impressions": 89349,
+          "ctr": 0.015030946065428824,
+          "position": 6.751681608076195
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/hws-syndrom-symptome-behandlung/"
+          ],
+          "clicks": 1071,
+          "impressions": 165932,
+          "ctr": 0.006454451220982089,
+          "position": 7.860918930646289
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/reizdarm-rueckenschmerzen-darm-ruecken-zusammenhang/"
+          ],
+          "clicks": 767,
+          "impressions": 46655,
+          "ctr": 0.01643982424177473,
+          "position": 6.2395670346157965
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/isg-blockierung-teufelskreis/"
+          ],
+          "clicks": 747,
+          "impressions": 44811,
+          "ctr": 0.016670014059048003,
+          "position": 8.338845372787931
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/kniearthrose-ohne-op-behandeln/"
+          ],
+          "clicks": 724,
+          "impressions": 36139,
+          "ctr": 0.020033758543401864,
+          "position": 6.304103599988932
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/schleudertrauma-spaetfolgen-langfristig-behandeln/"
+          ],
+          "clicks": 485,
+          "impressions": 33033,
+          "ctr": 0.014682287409560136,
+          "position": 6.942421215148488
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/zwerchfell-osteopathie-atmung-verdauung/"
+          ],
+          "clicks": 478,
+          "impressions": 37612,
+          "ctr": 0.012708709986174625,
+          "position": 7.308518557907051
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/schulter-impingement-rotatorenmanschette-uebungen/"
+          ],
+          "clicks": 408,
+          "impressions": 36201,
+          "ctr": 0.01127040689483716,
+          "position": 7.868069942819259
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/nackenschmerzen-schwindel-hws-vagus/"
+          ],
+          "clicks": 358,
+          "impressions": 63825,
+          "ctr": 0.005609087348217783,
+          "position": 7.703971797884841
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/hueftschmerzen-hueftarthrose-ohne-op-behandeln/"
+          ],
+          "clicks": 146,
+          "impressions": 8687,
+          "ctr": 0.01680672268907563,
+          "position": 8.024289167721882
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/kreuzbeinschmerzen-beckenstellung-rumpfstabilitaet/"
+          ],
+          "clicks": 130,
+          "impressions": 16225,
+          "ctr": 0.008012326656394453,
+          "position": 7.542249614791988
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/viszerale-osteopathie/"
+          ],
+          "clicks": 122,
+          "impressions": 8322,
+          "ctr": 0.014659937515020427,
+          "position": 6.6255707762557075
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/nackenschmerzen/"
+          ],
+          "clicks": 116,
+          "impressions": 22226,
+          "ctr": 0.005219112750832359,
+          "position": 7.460811662017457
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/cmd-nackenschmerzen-kiefergelenk/"
+          ],
+          "clicks": 111,
+          "impressions": 12218,
+          "ctr": 0.009084956621378294,
+          "position": 6.243002128007857
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/"
+          ],
+          "clicks": 109,
+          "impressions": 5615,
+          "ctr": 0.019412288512911845,
+          "position": 11.202493321460373
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/dehnen-rueckenschmerzen-mythos/"
+          ],
+          "clicks": 85,
+          "impressions": 4445,
+          "ctr": 0.019122609673790775,
+          "position": 5.917210348706412
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/schulterschmerzen-frozen-shoulder-osteopathie-statt-op/"
+          ],
+          "clicks": 61,
+          "impressions": 3541,
+          "ctr": 0.01722677209827732,
+          "position": 5.220841570177916
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/burnout-ganzheitlich-behandeln-glymphatisches-system/"
+          ],
+          "clicks": 47,
+          "impressions": 1929,
+          "ctr": 0.02436495593571799,
+          "position": 7.0326594090202175
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/spannungskopfschmerzen-muskel-oder-hws/"
+          ],
+          "clicks": 44,
+          "impressions": 4246,
+          "ctr": 0.010362694300518135,
+          "position": 11.026377767310409
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/schreibtisch-fehler-rueckenschmerzen/"
+          ],
+          "clicks": 39,
+          "impressions": 2000,
+          "ctr": 0.0195,
+          "position": 6.2495
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/sportverletzung-schneller-zurueck-training/"
+          ],
+          "clicks": 38,
+          "impressions": 5355,
+          "ctr": 0.007096171802054155,
+          "position": 7.249112978524743
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/chronische-kopfschmerzen-osteopathie-statt-tabletten/"
+          ],
+          "clicks": 33,
+          "impressions": 6309,
+          "ctr": 0.005230622919638612,
+          "position": 9.043271516880647
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/verdauungsbeschwerden/"
+          ],
+          "clicks": 28,
+          "impressions": 4468,
+          "ctr": 0.006266786034019696,
+          "position": 6.957027752909579
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/arthrose-gelenkbeschwerden/"
+          ],
+          "clicks": 18,
+          "impressions": 6541,
+          "ctr": 0.0027518728023238036,
+          "position": 4.388931356061764
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/blog/migraene-ohne-aura-osteopathie/"
+          ],
+          "clicks": 15,
+          "impressions": 2617,
+          "ctr": 0.00573175391669851,
+          "position": 7.1734810852120745
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/kopfschmerzen-migraene/"
+          ],
+          "clicks": 10,
+          "impressions": 2181,
+          "ctr": 0.004585052728106373,
+          "position": 8.278771205868868
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/stress-burnout/"
+          ],
+          "clicks": 10,
+          "impressions": 1266,
+          "ctr": 0.007898894154818325,
+          "position": 5.34913112164297
+        }
+      ],
+      "nonBlogPages": [
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/nackenschmerzen/"
+          ],
+          "clicks": 116,
+          "impressions": 22226,
+          "ctr": 0.005219112750832359,
+          "position": 7.460811662017457
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/"
+          ],
+          "clicks": 109,
+          "impressions": 5615,
+          "ctr": 0.019412288512911845,
+          "position": 11.202493321460373
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/verdauungsbeschwerden/"
+          ],
+          "clicks": 28,
+          "impressions": 4468,
+          "ctr": 0.006266786034019696,
+          "position": 6.957027752909579
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/arthrose-gelenkbeschwerden/"
+          ],
+          "clicks": 18,
+          "impressions": 6541,
+          "ctr": 0.0027518728023238036,
+          "position": 4.388931356061764
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/kopfschmerzen-migraene/"
+          ],
+          "clicks": 10,
+          "impressions": 2181,
+          "ctr": 0.004585052728106373,
+          "position": 8.278771205868868
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/stress-burnout/"
+          ],
+          "clicks": 10,
+          "impressions": 1266,
+          "ctr": 0.007898894154818325,
+          "position": 5.34913112164297
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/ueber-mich/"
+          ],
+          "clicks": 7,
+          "impressions": 270,
+          "ctr": 0.025925925925925925,
+          "position": 4.266666666666667
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/osteopathie-eimsbuettel/"
+          ],
+          "clicks": 6,
+          "impressions": 503,
+          "ctr": 0.011928429423459244,
+          "position": 7.341948310139165
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/osteopathie-kosten-hamburg/"
+          ],
+          "clicks": 6,
+          "impressions": 1193,
+          "ctr": 0.005029337803855826,
+          "position": 12.837384744341994
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/wissen/"
+          ],
+          "clicks": 5,
+          "impressions": 915,
+          "ctr": 0.00546448087431694,
+          "position": 9.442622950819672
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/terminbuchung/"
+          ],
+          "clicks": 4,
+          "impressions": 281,
+          "ctr": 0.014234875444839857,
+          "position": 5.174377224199288
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/"
+          ],
+          "clicks": 3,
+          "impressions": 257,
+          "ctr": 0.011673151750972763,
+          "position": 6.287937743190661
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/rueckenschmerzen/"
+          ],
+          "clicks": 3,
+          "impressions": 1027,
+          "ctr": 0.0029211295034079843,
+          "position": 7.63680623174294
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/sportosteopathie/"
+          ],
+          "clicks": 3,
+          "impressions": 472,
+          "ctr": 0.006355932203389831,
+          "position": 10.788135593220339
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/was-ist-osteopathie/"
+          ],
+          "clicks": 3,
+          "impressions": 2975,
+          "ctr": 0.0010084033613445378,
+          "position": 16.123025210084034
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/faq/"
+          ],
+          "clicks": 2,
+          "impressions": 1107,
+          "ctr": 0.0018066847335140017,
+          "position": 4.120144534778682
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/behandlungen/kraniosakrale-osteopathie/"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 6.714285714285714
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/kosten-ablauf/"
+          ],
+          "clicks": 0,
+          "impressions": 61,
+          "ctr": 0,
+          "position": 5.885245901639344
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/osteopath-hamburg/"
+          ],
+          "clicks": 0,
+          "impressions": 177,
+          "ctr": 0,
+          "position": 7.141242937853107
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/rueckenschmerzen-osteopathie-hamburg/"
+          ],
+          "clicks": 0,
+          "impressions": 359,
+          "ctr": 0,
+          "position": 15.54317548746518
+        },
+        {
+          "keys": [
+            "https://www.osteoalsen.de/terminbuchung"
+          ],
+          "clicks": 0,
+          "impressions": 47,
+          "ctr": 0,
+          "position": 12.97872340425532
+        }
+      ],
+      "pageBuckets": {
+        "blogClicks": 14673,
+        "otherClicks": 333
+      },
+      "selectedQueries": [
+        {
+          "keys": [
+            "vagusnerv übungen"
+          ],
+          "clicks": 520,
+          "impressions": 4134,
+          "ctr": 0.12578616352201258,
+          "position": 2.5379777455249153
+        },
+        {
+          "keys": [
+            "osteopathie alsen"
+          ],
+          "clicks": 18,
+          "impressions": 37,
+          "ctr": 0.4864864864864865,
+          "position": 1
+        },
+        {
+          "keys": [
+            "joshua alsen"
+          ],
+          "clicks": 15,
+          "impressions": 35,
+          "ctr": 0.42857142857142855,
+          "position": 1.0285714285714285
+        },
+        {
+          "keys": [
+            "osteopathie hamburg"
+          ],
+          "clicks": 12,
+          "impressions": 1208,
+          "ctr": 0.009933774834437087,
+          "position": 10.44205298013245
+        },
+        {
+          "keys": [
+            "hamburg osteopathie"
+          ],
+          "clicks": 1,
+          "impressions": 244,
+          "ctr": 0.004098360655737705,
+          "position": 8.147540983606557
+        },
+        {
+          "keys": [
+            "osteopath hamburg"
+          ],
+          "clicks": 1,
+          "impressions": 380,
+          "ctr": 0.002631578947368421,
+          "position": 10.702631578947368
+        }
+      ],
+      "devices": {
+        "rows": [
+          {
+            "keys": [
+              "MOBILE"
+            ],
+            "clicks": 11760,
+            "impressions": 875184,
+            "ctr": 0.013437174354192947,
+            "position": 6.894294228413682
+          },
+          {
+            "keys": [
+              "DESKTOP"
+            ],
+            "clicks": 2560,
+            "impressions": 164699,
+            "ctr": 0.015543506639384575,
+            "position": 8.23544769549299
+          },
+          {
+            "keys": [
+              "TABLET"
+            ],
+            "clicks": 651,
+            "impressions": 27754,
+            "ctr": 0.023456078403113065,
+            "position": 6.129675001801542
+          }
+        ],
+        "responseAggregationType": "byProperty"
+      },
+      "topCountries": [
+        {
+          "keys": [
+            "deu"
+          ],
+          "clicks": 13806,
+          "impressions": 980353,
+          "ctr": 0.014082682462337546,
+          "position": 6.9700271228832875
+        },
+        {
+          "keys": [
+            "aut"
+          ],
+          "clicks": 413,
+          "impressions": 27949,
+          "ctr": 0.014776915095352249,
+          "position": 7.318651830119146
+        },
+        {
+          "keys": [
+            "che"
+          ],
+          "clicks": 281,
+          "impressions": 18460,
+          "ctr": 0.015222101841820152,
+          "position": 8.526923076923076
+        },
+        {
+          "keys": [
+            "ita"
+          ],
+          "clicks": 89,
+          "impressions": 5706,
+          "ctr": 0.015597616543988784,
+          "position": 6.77900455660708
+        },
+        {
+          "keys": [
+            "esp"
+          ],
+          "clicks": 39,
+          "impressions": 2853,
+          "ctr": 0.013669821240799159,
+          "position": 7.513494567122327
+        },
+        {
+          "keys": [
+            "fra"
+          ],
+          "clicks": 33,
+          "impressions": 2167,
+          "ctr": 0.015228426395939087,
+          "position": 7.7914167051222885
+        }
+      ]
+    },
+    "current90": {
+      "total": {
+        "rows": [
+          {
+            "clicks": 48815,
+            "impressions": 3321074,
+            "ctr": 0.014698558357928791,
+            "position": 7.135306831464761
+          }
+        ],
+        "responseAggregationType": "byProperty"
+      }
+    },
+    "previous90": {
+      "total": {
+        "rows": [
+          {
+            "clicks": 23627,
+            "impressions": 1612846,
+            "ctr": 0.014649259755736133,
+            "position": 7.724194374416404
+          }
+        ],
+        "responseAggregationType": "byProperty"
+      }
+    },
+    "yearAgo28": {
+      "total": {
+        "responseAggregationType": "byProperty"
+      }
+    }
+  },
+  "posthog": {
+    "events": {
+      "status": 200,
+      "results": [
+        [
+          "$pageview",
+          5302,
+          "2025-10-12T19:40:35.580000Z",
+          "2026-02-24T12:18:18.150000Z"
+        ],
+        [
+          "$web_vitals",
+          4409,
+          "2025-11-29T19:28:39.935000Z",
+          "2026-01-23T11:54:23.726000Z"
+        ],
+        [
+          "$autocapture",
+          2400,
+          "2025-10-12T19:40:38.257000Z",
+          "2026-01-20T15:00:32.329000Z"
+        ],
+        [
+          "$pageleave",
+          2360,
+          "2025-10-12T20:00:22.596000Z",
+          "2026-02-14T10:38:56.792000Z"
+        ],
+        [
+          "booking_iframe_loaded",
+          212,
+          "2025-12-17T19:33:11.453000Z",
+          "2026-01-20T12:35:43.727000Z"
+        ],
+        [
+          "booking_scrolled_to_iframe",
+          209,
+          "2025-12-17T19:33:13.379000Z",
+          "2026-01-20T12:35:43.711000Z"
+        ],
+        [
+          "funnel_booking_interface_opened",
+          182,
+          "2025-11-29T20:22:53.130000Z",
+          "2026-01-17T16:27:18.118000Z"
+        ],
+        [
+          "appointment_click",
+          144,
+          "2025-11-29T20:22:56.014000Z",
+          "2026-01-16T08:58:28.786000Z"
+        ],
+        [
+          "cta_clicked",
+          143,
+          "2025-11-29T20:22:56.015000Z",
+          "2026-01-16T08:58:28.786000Z"
+        ],
+        [
+          "funnel_booking_cta_clicked",
+          142,
+          "2025-11-29T20:22:56.016000Z",
+          "2026-01-16T08:58:28.787000Z"
+        ],
+        [
+          "booking_significant_time",
+          87,
+          "2025-12-17T21:05:09.679000Z",
+          "2026-01-20T12:36:43.700000Z"
+        ],
+        [
+          "booking_page_exit",
+          73,
+          "2025-12-18T09:55:19.265000Z",
+          "2026-01-20T11:17:17.679000Z"
+        ],
+        [
+          "$rageclick",
+          9,
+          "2025-12-03T04:36:25.025000Z",
+          "2026-01-20T08:40:09.811000Z"
+        ],
+        [
+          "email_click",
+          2,
+          "2025-12-04T18:02:16.541000Z",
+          "2026-01-07T21:17:18.236000Z"
+        ],
+        [
+          "booking_alternative_contact",
+          1,
+          "2026-01-14T09:25:40.312000Z",
+          "2026-01-14T09:25:40.312000Z"
+        ],
+        [
+          "phone_click",
+          1,
+          "2026-01-19T17:08:14.623000Z",
+          "2026-01-19T17:08:14.623000Z"
+        ],
+        [
+          "test_button_clicked",
+          1,
+          "2025-10-12T19:40:38.259000Z",
+          "2025-10-12T19:40:38.259000Z"
+        ]
+      ]
+    },
+    "recent": {
+      "status": 200,
+      "results": []
+    },
+    "hosts": {
+      "status": 200,
+      "results": [
+        [
+          "www.osteoalsen.de",
+          15557,
+          "2026-02-24T12:18:18.150000Z"
+        ],
+        [
+          "localhost:3000",
+          104,
+          "2026-01-16T22:01:04.343000Z"
+        ],
+        [
+          "localhost:3001",
+          11,
+          "2025-12-18T02:22:14.685000Z"
+        ],
+        [
+          null,
+          5,
+          "2025-10-12T20:00:22.596000Z"
+        ]
+      ]
+    }
+  },
+  "indexInspection": [
+    {
+      "path": "/osteopathie-rotherbaum/",
+      "result": {
+        "verdict": "NEUTRAL",
+        "coverageState": "Discovered - currently not indexed",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "referringUrls": [
+          "https://www.osteoalsen.de/blog/kreuzbeinschmerzen-beckenstellung-rumpfstabilitaet/",
+          "https://www.osteoalsen.de/was-ist-osteopathie/"
+        ],
+        "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+      }
+    },
+    {
+      "path": "/terminbuchung/",
+      "result": {
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-09-16T02:42:29Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://www.osteoalsen.de/terminbuchung/",
+        "userCanonical": "https://www.osteoalsen.de/",
+        "referringUrls": [
+          "https://www.osteoalsen.de/blog/",
+          "https://www.osteoalsen.de/kosten-ablauf/"
+        ],
+        "crawledAs": "MOBILE"
+      }
+    },
+    {
+      "path": "/blog/",
+      "result": {
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-09-18T09:36:29Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://www.osteoalsen.de/blog/",
+        "userCanonical": "https://www.osteoalsen.de/",
+        "referringUrls": [
+          "https://www.osteoalsen.de/blog/tag/r%C3%BCckenschmerzen-hamburg/",
+          "https://www.osteoalsen.de/kosten-ablauf/"
+        ],
+        "crawledAs": "MOBILE"
+      }
+    }
+  ]
+}

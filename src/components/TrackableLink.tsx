@@ -1,3 +1,5 @@
+'use client';
+
 interface TrackableLinkProps {
   href: string;
   children: React.ReactNode;
@@ -7,15 +9,16 @@ interface TrackableLinkProps {
 }
 
 /**
- * Simple link component (tracking disabled for stability)
+ * Contact links are tracked centrally by Analytics after consent.
  */
 export default function TrackableLink({
   href,
   children,
   className = '',
+  source = 'generic',
 }: TrackableLinkProps) {
   return (
-    <a href={href} className={className}>
+    <a href={href} className={className} data-analytics-location={source}>
       {children}
     </a>
   );
