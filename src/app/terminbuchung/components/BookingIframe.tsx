@@ -7,6 +7,9 @@ import { ANALYTICS_CONSENT_EVENT, getAnalyticsConsent } from "@/lib/analytics-co
 export default function BookingIframe() {
   const [iframeLoaded, setIframeLoaded] = useState(false);
   const [iframeHeight, setIframeHeight] = useState<number>(900);
+  // Erst nach der ersten Hoehenmeldung von Lucar folgt das iframe dem Inhalt;
+  // bis dahin haelt es die Startgroesse.
+  const [autoHeight, setAutoHeight] = useState(false);
   const [hasScrolledToIframe, setHasScrolledToIframe] = useState(false);
   const [iframeSrc, setIframeSrc] = useState("https://lucar.app/booking/osteopathie-alsen?embed=true");
   const iframeRef = useRef<HTMLIFrameElement>(null);
@@ -31,9 +34,11 @@ export default function BookingIframe() {
       if (!event.data || typeof event.data !== 'object') return;
 
       switch (event.data.type) {
+        case 'lucar:ready':
         case 'lucar:resize':
-          if (typeof event.data.height === 'number' && event.data.height > 200) {
+          if (typeof event.data.height === 'number' && event.data.height > 0) {
             setIframeHeight(Math.ceil(event.data.height));
+            setAutoHeight(true);
           }
           break;
         case 'lucar:slot_selected':
@@ -100,12 +105,20 @@ export default function BookingIframe() {
           </div>
         </div>
       )}
+      {/* Hoehe als Style statt als height-Attribut: ein CSS-Reset der Seite
+          ueberschrieb das Attribut, das iframe blieb auf der Mindesthoehe und
+          bekam beim Aufklappen der Uhrzeiten einen Scrollbalken (26.09.2026). */}
       <iframe
         ref={iframeRef}
         src={iframeSrc}
         width="100%"
-        height={iframeHeight}
-        style={{ minHeight: '700px', border: 'none' }}
+        scrolling={autoHeight ? 'no' : undefined}
+        style={{
+          height: `${iframeHeight}px`,
+          border: 'none',
+          overflow: autoHeight ? 'hidden' : undefined,
+          transition: 'height 0.25s ease',
+        }}
         loading="lazy"
         onLoad={handleIframeLoad}
         className="w-full"
