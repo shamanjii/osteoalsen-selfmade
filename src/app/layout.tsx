@@ -3,7 +3,6 @@ import { Epilogue, Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import { LocalBusinessStructuredData, WebsiteStructuredData } from "@/components/StructuredData";
 import { RootErrorBoundary } from "@/components/RootErrorBoundary";
-import ChatbotWidget from "@/components/ChatbotWidget";
 import Analytics from "@/components/Analytics";
 
 const epilogue = Epilogue({
@@ -138,7 +137,6 @@ export default function RootLayout({
             priceRange="€€"
           />
           {children}
-          <ChatbotWidget />
           <Analytics />
         </RootErrorBoundary>
       </body>

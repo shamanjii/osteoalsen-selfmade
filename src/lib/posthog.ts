@@ -23,7 +23,6 @@ export function initPostHog(): Promise<boolean> {
     posthog.init(key, {
       api_host: host,
       person_profiles: 'never',
-      ip: false,
       persistence: 'localStorage+cookie',
       capture_pageview: false,
       capture_pageleave: false,

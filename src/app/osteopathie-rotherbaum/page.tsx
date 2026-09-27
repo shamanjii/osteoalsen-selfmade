@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
+import MapEmbed from "@/components/MapEmbed";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQSchema from "@/components/FAQSchema";
 import LocalBusinessSchema from "@/components/LocalBusinessSchema";
@@ -209,15 +210,11 @@ export default function OsteopathieRotherbaumPage() {
 
               <div>
                 <div className="bg-slate-100 rounded-xl overflow-hidden" style={{ height: '500px' }}>
-                  <iframe
+                  <MapEmbed
                     src="https://maps.google.com/maps?q=Rappstra%C3%9Fe+7,+20146+Hamburg&t=m&z=15&output=embed&iwloc=near"
-                    className="w-full h-full"
-                    style={{ border: 0 }}
-                    allowFullScreen
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
                     title="Karte Osteopathie Praxis Hamburg Rotherbaum - Rappstraße 7"
-                  ></iframe>
+                    address="Rappstraße 7, 20146 Hamburg"
+                  />
                 </div>
               </div>
             </div>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import MapEmbed from "@/components/MapEmbed";
 import { PhoneLink, EmailLink } from '@/components/TrackableLink';
 
 export default function ContactSection() {
@@ -171,16 +172,11 @@ export default function ContactSection() {
                         <div>
                             <h4 className="text-slate-900 text-lg font-medium mb-4 font-epilogue text-center">Praxis Rotherbaum</h4>
                             <div className="rounded-lg overflow-hidden shadow-md border border-slate-200 h-[300px]">
-                                <iframe
+                                <MapEmbed
                                     src="https://www.google.com/maps?q=Rappstraße+7,+20146+Hamburg&output=embed"
-                                    width="100%"
-                                    height="300"
-                                    className="block h-full w-full"
-                                    style={{ border: 0, height: '100%' }}
-                                    allowFullScreen
-                                    referrerPolicy="no-referrer-when-downgrade"
                                     title="Praxis Rotherbaum - Rappstraße 7, 20146 Hamburg"
-                                ></iframe>
+                                    address="Rappstraße 7, 20146 Hamburg"
+                                />
                             </div>
                             <p className="text-slate-600 text-sm mt-3 text-center">
                                 Rappstraße 7, 20146 Hamburg
@@ -191,16 +187,11 @@ export default function ContactSection() {
                         <div>
                             <h4 className="text-slate-900 text-lg font-medium mb-4 font-epilogue text-center">Praxis Eimsbüttel</h4>
                             <div className="rounded-lg overflow-hidden shadow-md border border-slate-200 h-[300px]">
-                                <iframe
+                                <MapEmbed
                                     src="https://www.google.com/maps?q=Stresemannallee+118,+22529+Hamburg&output=embed"
-                                    width="100%"
-                                    height="300"
-                                    className="block h-full w-full"
-                                    style={{ border: 0, height: '100%' }}
-                                    allowFullScreen
-                                    referrerPolicy="no-referrer-when-downgrade"
                                     title="Praxis Eimsbüttel - Stresemannallee 118, 22529 Hamburg"
-                                ></iframe>
+                                    address="Stresemannallee 118, 22529 Hamburg"
+                                />
                             </div>
                             <p className="text-slate-600 text-sm mt-3 text-center">
                                 Stresemannallee 118, 22529 Hamburg
