@@ -38,7 +38,7 @@ export default function ImpressumPage() {
           {/* Business Info */}
           <div className="bg-slate-50 border-l-4 border-slate-900 p-6 rounded-lg mb-8">
             <h2 className="text-xl font-semibold text-slate-900 mb-4 font-epilogue">
-              🏥 Heilpraxis für Osteopathie Joshua Alsen
+              🏥 Osteopathie Alsen – Heilpraxis für Osteopathie Hamburg
             </h2>
             <div className="space-y-2 text-slate-700">
               <p>
@@ -285,7 +285,7 @@ export default function ImpressumPage() {
       <footer className="bg-slate-900 text-white py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center">
           <p className="mb-2">
-            &copy; 2025 Osteopathie Alsen - Joshua Alsen. Alle Rechte
+            &copy; 2026 Osteopathie Alsen – Heilpraxis für Osteopathie Hamburg. Alle Rechte
             vorbehalten.
           </p>
           <p className="text-slate-400 text-sm">

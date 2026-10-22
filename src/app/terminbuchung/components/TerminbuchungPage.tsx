@@ -156,6 +156,7 @@ export default function TerminbuchungPage() {
                   <div>
                     <h4 className="font-semibold text-slate-900 mb-1">Praxisadresse</h4>
                     <p className="text-slate-600 leading-relaxed">{location.address}</p>
+                    <p className="text-slate-500 text-sm mt-1">In den Räumen der Osteopathie Praxis Hamburg. Bitte dort klingeln.</p>
                   </div>
                 </div>
 

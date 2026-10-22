@@ -112,7 +112,7 @@ export default function RootLayout({
         <RootErrorBoundary>
           <WebsiteStructuredData />
           <LocalBusinessStructuredData
-            name="Joshua Alsen - Osteopathie Hamburg"
+            name="Osteopathie Alsen – Heilpraxis für Osteopathie Hamburg"
             description="VFO-zertifizierter Osteopath und Heilpraktiker in Hamburg-Rotherbaum & Eimsbüttel. Ganzheitliche osteopathische Behandlung für Erwachsene. Kassenzuschuss möglich."
             url="https://www.osteoalsen.de"
             telephone="+4917643990001"

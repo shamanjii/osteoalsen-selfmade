@@ -159,8 +159,7 @@ export default function OsteopathieEimsbuettelPage() {
                   <strong>Stresemannallee 118</strong><br />
                   22529 Hamburg-Eimsbüttel<br />
                   <br />
-                  Ich praktiziere in den etablierten Räumlichkeiten der{" "}
-                  <strong>Praxis für Osteopathie Hamburg Rotherbaum & Eimsbüttel</strong>.
+                  In den Räumen der Osteopathie Praxis Hamburg. Bitte dort klingeln.
                 </p>
               </div>
 

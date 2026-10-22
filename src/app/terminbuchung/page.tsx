@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
-  "name": "Osteopathie Alsen - Joshua Alsen",
+  "name": "Osteopathie Alsen – Heilpraxis für Osteopathie Hamburg",
   "description": "Heilpraxis für Osteopathie in Hamburg mit zwei Standorten in Rotherbaum und Eimsbüttel",
   "url": "https://www.osteoalsen.de",
   "telephone": "+49176-4399-0001",

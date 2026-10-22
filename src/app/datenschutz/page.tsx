@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 export const metadata = {
   title: "Datenschutzerklärung - Osteopathie Hamburg | Joshua Alsen",
   description:
-    "Informationen zur Datenverarbeitung gemäß DSGVO der Heilpraxis für Osteopathie Joshua Alsen Hamburg",
+    "Informationen zur Datenverarbeitung gemäß DSGVO von Osteopathie Alsen – Heilpraxis für Osteopathie Hamburg",
   robots: "noindex, nofollow",
 };
 
@@ -80,7 +80,7 @@ export default function DatenschutzPage() {
             </h2>
             <div className="space-y-2 text-slate-700">
               <p>
-                <strong>Heilpraxis für Osteopathie Joshua Alsen</strong>
+                <strong>Osteopathie Alsen – Heilpraxis für Osteopathie Hamburg</strong>
               </p>
               <p>Rappstraße 7, 20146 Hamburg</p>
               <p>Stresemannallee 118, 22529 Hamburg</p>
@@ -434,7 +434,7 @@ export default function DatenschutzPage() {
       <footer className="bg-slate-900 text-white py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center">
           <p className="mb-2">
-            &copy; 2026 Osteopathie Alsen - Joshua Alsen. Alle Rechte
+            &copy; 2026 Osteopathie Alsen – Heilpraxis für Osteopathie Hamburg. Alle Rechte
             vorbehalten.
           </p>
           <p className="text-slate-400 text-sm">

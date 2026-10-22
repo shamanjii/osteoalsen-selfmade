@@ -159,7 +159,9 @@ export default function OsteopathieRotherbaumPage() {
                     <strong>Rappstraße 7</strong><br />
                     20146 Hamburg-Rotherbaum<br />
                     <br />
-                    Praxis im Herzen des Uni-Viertels, zwischen Grindel und Alster.
+                    Praxis im Herzen des Uni-Viertels, zwischen Grindel und Alster.<br />
+                    <br />
+                    In den Räumen der Osteopathie Praxis Hamburg. Bitte dort klingeln.
                   </p>
                 </div>
 

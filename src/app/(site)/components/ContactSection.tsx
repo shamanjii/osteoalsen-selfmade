@@ -100,6 +100,9 @@ export default function ContactSection() {
                                         Rappstraße 7<br />
                                         20146 Hamburg
                                     </p>
+                                    <p className="text-slate-500 leading-relaxed text-sm mt-2">
+                                        In den Räumen der Osteopathie Praxis Hamburg. Bitte dort klingeln.
+                                    </p>
                                 </div>
 
                                 <div>
@@ -138,6 +141,9 @@ export default function ContactSection() {
                                     <p className="text-slate-600 leading-relaxed">
                                         Stresemannallee 118<br />
                                         22529 Hamburg
+                                    </p>
+                                    <p className="text-slate-500 leading-relaxed text-sm mt-2">
+                                        In den Räumen der Osteopathie Praxis Hamburg. Bitte dort klingeln.
                                     </p>
                                 </div>
 
