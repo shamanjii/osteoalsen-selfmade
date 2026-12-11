@@ -83,7 +83,7 @@ const faqData = [
       {
         question: "Wie lange muss ich auf einen Termin warten?",
         answer:
-          "Die Wartezeit variiert je nach Auslastung. In der Regel können Sie innerhalb von 1-2 Wochen einen Termin bekommen. Bei akuten Beschwerden versuche ich, Ihnen zeitnah einen Termin anzubieten. Bei dringenden Fällen rufen Sie mich bitte direkt an unter 0176 4399 0001.",
+          "Die Wartezeit variiert je nach Auslastung. In der Regel bekommen Sie binnen 24–48 Stunden einen Termin. Bei akuten Beschwerden versuche ich, Ihnen zeitnah einen Termin anzubieten. Bei dringenden Fällen rufen Sie mich bitte direkt an unter 0176 4399 0001.",
       },
       {
         question: "Kann ich einen Termin absagen oder verschieben?",

@@ -682,7 +682,7 @@ Sie verbringen 2.000 Stunden pro Jahr am Schreibtisch. **Jede Stunde kann Heilun
 
 **Fragen zur Ergonomie oder Beschwerden?**
 → [Schreiben Sie uns](https://www.osteoalsen.de/terminbuchung/)
-→ Telefon: 040 / 1234567 (Mo-Fr 9-18 Uhr)
+→ Telefon: +49 176 43990001
 
 **Standort:**
 Osteopathie Alsen – Praxis für Osteopathie

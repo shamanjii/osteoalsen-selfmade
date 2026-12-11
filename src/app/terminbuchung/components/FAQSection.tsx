@@ -11,7 +11,7 @@ const faqs: FAQ[] = [
   {
     id: 1,
     question: 'Wie schnell bekomme ich einen Termin?',
-    answer: 'In der Regel kann ich Ihnen innerhalb von 1-2 Wochen einen Termin anbieten. Bei akuten Beschwerden versuche ich, kurzfristige Termine zu ermöglichen.'
+    answer: 'In der Regel kann ich Ihnen binnen 24–48 Stunden einen Termin anbieten. Bei akuten Beschwerden versuche ich, kurzfristige Termine zu ermöglichen.'
   },
   {
     id: 2,

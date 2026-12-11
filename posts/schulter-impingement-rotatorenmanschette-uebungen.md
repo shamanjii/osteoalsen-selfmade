@@ -495,7 +495,7 @@ Als VFO-zertifizierter Osteopath in Hamburg behandle ich Schulter-Impingement ga
 
 **📞 Termin buchen:**
 - **Online:** [www.osteoalsen.de/terminbuchung](/terminbuchung/)
-- **Telefon:** [0176 43990001](tel:+4017643990001)
+- **Telefon:** [0176 43990001](tel:+4917643990001)
 
 **Standorte:** Rotherbaum (Rappstraße 7) & Eimsbüttel (Stresemannallee 118)
 

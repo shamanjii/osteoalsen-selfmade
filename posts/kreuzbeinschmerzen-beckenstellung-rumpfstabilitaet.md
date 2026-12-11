@@ -231,7 +231,7 @@ Schmerzen über dem Kreuzbein, die immer wiederkommen? **Es liegt nicht daran, d
 
 **Oder haben Sie Fragen?**
 → [Schreiben Sie uns](https://www.osteoalsen.de/terminbuchung/)
-→ Telefon: 040 / 1234567 (Mo-Fr 9-18 Uhr)
+→ Telefon: +49 176 43990001
 
 **Standort:**
 Osteopathie Alsen – Praxis für Osteopathie

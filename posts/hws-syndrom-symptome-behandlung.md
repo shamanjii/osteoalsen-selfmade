@@ -577,8 +577,7 @@ Das **HWS-Syndrom** ist der Oberbegriff für alle Beschwerden der Halswirbelsäu
 ### Was kostet die osteopathische Behandlung?
 
 **In meiner Praxis:**
-- Erstbehandlung (60 Minuten): 150 Euro
-- Folgebehandlung (45 Minuten): 120 Euro
+- 150 Euro pro Sitzung (Erst- und Folgebehandlung)
 
 **Kostenübernahme:**
 - Viele gesetzliche Krankenkassen bezuschussen Osteopathie meist mit einem festen Betrag von 30-40 Euro pro Sitzung ([Details je Kasse](/blog/osteopathie-hamburg-krankenkasse-erstattung-2026/))

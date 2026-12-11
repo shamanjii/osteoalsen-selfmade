@@ -310,8 +310,7 @@ Spannungskopfschmerz entsteht meist durch muskuläre Verspannungen (Nacken, Kief
 
 ### Was kostet eine osteopathische Behandlung bei Kopfschmerzen?
 
-**Ersttermin** (60-90 Min): 90-130€
-**Folgetermine** (45-60 Min): 80-110€
+In meiner Praxis kostet eine Sitzung **150€** (Erst- und Folgebehandlung).
 
 **Private Krankenversicherung:** Meist 80-100% Erstattung (mit Heilpraktiker-Zusatz)
 **Gesetzliche Krankenkasse:** Teilweise Zuschüsse, meist 3-4 Sitzungen/Jahr mit ärztlichem Rezept ([Details je Kasse](/blog/osteopathie-hamburg-krankenkasse-erstattung-2026/))
@@ -358,7 +357,7 @@ Bei fachgerechter Anwendung sind Nebenwirkungen **selten und mild**:
 | **Zeitrahmen** | Sofortwirkung (30-60 Min) | Verlauf über mehrere Sitzungen (individuell verschieden) |
 | **Nachhaltigkeit** | Symptom kehrt zurück | Langfristige Besserung möglich |
 | **Nebenwirkungen** | Magenschäden, Abhängigkeit | Selten, meist mild |
-| **Kosten** | 5-15€/Packung (Dauerkonsum teuer) | 80-130€/Sitzung (4-8 Sitzungen) |
+| **Kosten** | 5-15€/Packung (Dauerkonsum teuer) | 150€/Sitzung (4-8 Sitzungen) |
 | **Ansatz** | Passiv (Tablette schlucken) | Aktiv (Übungen + Behandlung) |
 
 **Fazit:** Schmerzmittel sind wichtig für **akute** Linderung. Osteopathie ist der Weg zu **langfristiger** Besserung.
@@ -393,7 +392,7 @@ Bei fachgerechter Anwendung sind Nebenwirkungen **selten und mild**:
 
 ### Option 1: Online-Terminbuchung (empfohlen)
 
-Buchen Sie Ihren **Ersttermin** (60 Min) bequem online. In Hamburg sind freie Termine meist innerhalb von 1-2 Wochen verfügbar.
+Buchen Sie Ihren **Ersttermin** (60 Min) bequem online. In Hamburg sind freie Termine in der Regel binnen 24–48 Stunden verfügbar.
 
 [→ Jetzt Termin online buchen](/terminbuchung/)
 
@@ -441,7 +440,7 @@ Weitere Artikel, die Sie interessieren könnten:
 - Ziel: Weniger Kopfschmerz-Tage, weniger Schmerzmittel
 
 **Kosten:**
-- 80-130€ pro Sitzung
+- 150€ pro Sitzung
 - Teilweise Erstattung durch Krankenkasse
 
 **Nächster Schritt:**

@@ -65,7 +65,7 @@ const faqItems = [
   },
   {
     question: 'Was kostet die osteopathische Behandlung bei Arthrose?',
-    answer: 'Eine osteopathische Sitzung (60 Minuten) kostet in meiner Praxis 120 Euro. Viele gesetzliche Krankenkassen erstatten 20-40 Euro pro Sitzung (3-6 Sitzungen pro Jahr), private Krankenversicherungen übernehmen meist die vollen Kosten nach Gebührenordnung für Heilpraktiker (GebüH). Ich erstelle nach jeder Behandlung eine detaillierte Rechnung, die Sie bei Ihrer Kasse einreichen können. Eine Investition in Ihre Gesundheit, die sich durch verbesserte Lebensqualität und oft vermiedene Folgekosten rechnet.'
+    answer: 'Eine osteopathische Sitzung (60 Minuten) kostet in meiner Praxis 150 Euro. Viele gesetzliche Krankenkassen erstatten 20-40 Euro pro Sitzung (3-6 Sitzungen pro Jahr), private Krankenversicherungen übernehmen meist die vollen Kosten nach Gebührenordnung für Heilpraktiker (GebüH). Ich erstelle nach jeder Behandlung eine detaillierte Rechnung, die Sie bei Ihrer Kasse einreichen können. Eine Investition in Ihre Gesundheit, die sich durch verbesserte Lebensqualität und oft vermiedene Folgekosten rechnet.'
   },
   {
     question: 'Können auch jüngere Menschen mit Gelenkbeschwerden behandelt werden?',

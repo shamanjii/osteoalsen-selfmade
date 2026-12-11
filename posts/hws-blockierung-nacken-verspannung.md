@@ -492,8 +492,7 @@ In meiner Praxis in Hamburg behandle ich regelmäßig [Nackenschmerzen](/behandl
 - Je nach Tarif: 80-100% der Kosten
 
 **Kosten in meiner Praxis:**
-- Erstbehandlung (60 Min.): 150€
-- Folgebehandlung (45 Min.): 120€
+- 150€ pro Sitzung (Erst- und Folgebehandlung)
 
 ---
 
