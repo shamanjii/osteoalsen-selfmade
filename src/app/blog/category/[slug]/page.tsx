@@ -43,6 +43,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         title: `${category.name} Blog | Osteoalsen Hamburg`,
         description: category.description,
         keywords: category.keywords,
+        alternates: { canonical: `/blog/category/${slug}/` },
         openGraph: {
             title: `${category.name} Blog | Osteoalsen Hamburg`,
             description: category.description,

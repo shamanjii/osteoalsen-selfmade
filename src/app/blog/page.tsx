@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "Osteopathie Blog | Fachartikel Hamburg - Osteoalsen",
     description: "Entdecken Sie evidenzbasierte Fachartikel zu Osteopathie, ganzheitlicher Gesundheit und bewährten Behandlungsmethoden von Osteopath Joshua Alsen aus Hamburg.",
     keywords: ["Osteopathie Blog", "Osteopathie Artikel", "Gesundheitstipps", "Rückenschmerzen", "Kopfschmerzen", "Sportverletzungen", "Osteopath Hamburg"],
+    alternates: { canonical: "/blog/" },
     openGraph: {
         title: "Osteopathie Blog | Fachartikel & Gesundheitstipps",
         description: "Evidenzbasierte Fachartikel zu Osteopathie und ganzheitlicher Gesundheit von Osteopath Joshua Alsen",
