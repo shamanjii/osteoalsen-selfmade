@@ -130,6 +130,11 @@ export default async function BlogPost({ params }: PageProps) {
     }
 
     const allPosts = await getAllPosts();
+    // RelatedArticles laeuft im Browser: alles, was hier uebergeben wird, landet
+    // in jeder Artikelseite. Deshalb nur die Kartendaten, nicht die Volltexte.
+    const relatedCandidates = allPosts.map(({ slug, title, excerpt, keywords, category, image, alt, date, readingTime }) => ({
+        slug, title, excerpt: excerpt || '', keywords, category, image, alt, date, readingTime,
+    }));
 
     // Extract FAQs from content for structured data
     const faqs = extractFAQs(post.content);
@@ -302,7 +307,7 @@ export default async function BlogPost({ params }: PageProps) {
 
             {/* Related Articles */}
             <div className="mx-auto max-w-7xl px-3 sm:px-4 lg:px-6">
-                <RelatedArticles currentSlug={post.slug} articles={allPosts} />
+                <RelatedArticles currentSlug={post.slug} articles={relatedCandidates} />
             </div>
         </>
     );
