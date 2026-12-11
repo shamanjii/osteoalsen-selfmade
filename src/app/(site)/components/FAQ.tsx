@@ -21,7 +21,7 @@ const faqs = [
     {
         id: 3,
         question: "Übernehmen Krankenkassen Osteopathie-Kosten in Hamburg?",
-        answer: `<p>Ja, viele private Krankenkassen übernehmen die vollen Kosten. Gesetzliche Krankenkassen (TK, DAK, Barmer, AOK) bezuschussen oft 40-60€ pro Sitzung (meist 3-6 Sitzungen pro Jahr).</p>
+        answer: `<p>Ja, viele private Krankenkassen übernehmen die vollen Kosten. Viele gesetzliche Kassen zahlen einen festen Zuschuss, meist 30-40€ pro Sitzung für 3-4 Sitzungen im Jahr (z. B. TK und DAK je 40€). Barmer und AOK zahlen nur über ein Bonusprogramm. <a href='/blog/osteopathie-hamburg-krankenkasse-erstattung-2026/'>Übersicht: Was Hamburger Kassen zahlen</a></p>
         <p>Eine ärztliche Verordnung ist bei gesetzlichen Kassen häufig erforderlich. Als VFO-zertifizierter Osteopath erfülle ich alle Anforderungen der Krankenkassen für eine Kostenerstattung.</p>`
     },
     {

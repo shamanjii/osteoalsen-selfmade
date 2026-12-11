@@ -74,7 +74,7 @@ export default function VerdauungPage() {
           },
           {
             question: "Übernimmt die Krankenkasse die Kosten?",
-            answer: "Die gesetzlichen Krankenkassen übernehmen osteopathische Behandlungen nicht vollständig, viele bezuschussen jedoch 3-6 Sitzungen pro Jahr mit 30-60 Euro pro Sitzung. Voraussetzung ist meist eine ärztliche Empfehlung. Private Krankenversicherungen und Zusatzversicherungen erstatten je nach Tarif 80-100% der Kosten. Prüfen Sie vor der ersten Behandlung Ihre Versicherungsbedingungen. Auch ohne Erstattung lohnt sich die Investition in Ihre Gesundheit bei chronischen Verdauungsbeschwerden oft."
+            answer: "Die gesetzlichen Krankenkassen übernehmen osteopathische Behandlungen nicht vollständig, viele bezuschussen jedoch 3-4 Sitzungen pro Jahr mit meist 30-40 Euro pro Sitzung. Voraussetzung ist meist eine ärztliche Empfehlung. Private Krankenversicherungen und Zusatzversicherungen erstatten je nach Tarif 80-100% der Kosten. Prüfen Sie vor der ersten Behandlung Ihre Versicherungsbedingungen. Auch ohne Erstattung lohnt sich die Investition in Ihre Gesundheit bei chronischen Verdauungsbeschwerden oft."
           },
           {
             question: "Können Nahrungsmittelunverträglichkeiten behandelt werden?",

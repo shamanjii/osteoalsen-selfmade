@@ -52,7 +52,7 @@ export default function WasIstOsteopathiePage() {
           {
             question: "Was kostet eine osteopathische Behandlung?",
             answer:
-              "Eine osteopathische Behandlung kostet in meiner Praxis 150 Euro und dauert 45-60 Minuten. Der Preis gilt für Erst- und Folgebehandlungen. Viele private Krankenversicherungen übernehmen die Kosten vollständig. Auch zahlreiche gesetzliche Krankenkassen wie TK, Barmer, DAK und AOK bezuschussen osteopathische Behandlungen mit 30-60 Euro pro Sitzung. Informieren Sie sich bei Ihrer Krankenkasse über die genauen Erstattungsmodalitäten.",
+              "Eine osteopathische Behandlung kostet in meiner Praxis 150 Euro und dauert 45-60 Minuten. Der Preis gilt für Erst- und Folgebehandlungen. Viele private Krankenversicherungen übernehmen die Kosten vollständig. Viele gesetzliche Krankenkassen zahlen einen festen Zuschuss von meist 30-40 Euro pro Sitzung, zum Beispiel TK und DAK mit je 40 Euro. Informieren Sie sich bei Ihrer Krankenkasse über die genauen Erstattungsmodalitäten.",
           },
           {
             question: "Wie läuft die erste Behandlung ab?",
@@ -67,7 +67,7 @@ export default function WasIstOsteopathiePage() {
           {
             question: "Übernimmt die Krankenkasse die Kosten?",
             answer:
-              "Private Krankenversicherungen übernehmen in der Regel die Kosten vollständig, wenn eine ärztliche Verordnung vorliegt. Viele gesetzliche Krankenkassen bezuschussen osteopathische Behandlungen mit 30-60 Euro pro Sitzung (meist 3-6 Sitzungen pro Jahr). Zu den erstattenden Kassen gehören unter anderem: TK (Techniker Krankenkasse), Barmer, DAK, AOK, IKK, KKH und BKK. Die genauen Konditionen variieren je nach Kasse. Bitte informieren Sie sich vorab bei Ihrer Krankenkasse über die Erstattungsmöglichkeiten und erforderlichen Unterlagen.",
+              "Private Krankenversicherungen übernehmen in der Regel die Kosten vollständig, wenn eine ärztliche Verordnung vorliegt. Viele gesetzliche Krankenkassen bezuschussen osteopathische Behandlungen mit meist 30-40 Euro pro Sitzung (3-4 Sitzungen pro Jahr), zum Beispiel TK, DAK, HEK und hkk. Barmer und AOK zahlen nur über ein Bonusprogramm. Die genauen Konditionen variieren je nach Kasse. Bitte informieren Sie sich vorab bei Ihrer Krankenkasse über die Erstattungsmöglichkeiten und erforderlichen Unterlagen.",
           },
           {
             question: "Was ist der Unterschied zwischen Osteopathie und Physiotherapie?",
@@ -838,7 +838,7 @@ export default function WasIstOsteopathiePage() {
 
               <h3 className="text-xl font-semibold text-slate-900 mt-8 mb-4 font-epilogue">Gesetzliche Krankenversicherung</h3>
               <p className="mb-4">
-                Viele gesetzliche Krankenkassen bezuschussen osteopathische Behandlungen mit <strong>30-60 Euro pro Sitzung</strong>, meist für 3-6 Sitzungen pro Jahr. Voraussetzung ist oft eine ärztliche Empfehlung oder Verordnung.
+                Viele gesetzliche Krankenkassen bezuschussen osteopathische Behandlungen mit <strong>meist 30-40 Euro pro Sitzung</strong>, meist für 3-4 Sitzungen pro Jahr. Voraussetzung ist oft eine ärztliche Empfehlung oder Verordnung.
               </p>
 
               <div className="bg-green-50 border-2 border-green-200 rounded-xl p-6">
@@ -846,23 +846,21 @@ export default function WasIstOsteopathiePage() {
                 <div className="grid md:grid-cols-2 gap-4">
                   <div>
                     <ul className="space-y-2 list-disc list-inside text-sm">
-                      <li><strong>TK (Techniker Krankenkasse):</strong> bis zu 120€/Jahr</li>
-                      <li><strong>Barmer:</strong> bis zu 100€/Jahr</li>
-                      <li><strong>DAK Gesundheit:</strong> bis zu 120€/Jahr</li>
-                      <li><strong>AOK:</strong> Varies by region (meist 60-80€/Jahr)</li>
+                      <li><strong>TK (Techniker Krankenkasse):</strong> 40€ pro Sitzung, bis zu 120€/Jahr</li>
+                      <li><strong>DAK-Gesundheit:</strong> 40€ pro Sitzung, bis zu 120€/Jahr</li>
+                      <li><strong>hkk:</strong> 40€ pro Sitzung, bis zu 160€/Jahr</li>
                     </ul>
                   </div>
                   <div>
                     <ul className="space-y-2 list-disc list-inside text-sm">
-                      <li><strong>IKK:</strong> bis zu 180€/Jahr</li>
-                      <li><strong>KKH:</strong> bis zu 150€/Jahr</li>
-                      <li><strong>BKK:</strong> Varies (meist 60-120€/Jahr)</li>
-                      <li><strong>HEK:</strong> bis zu 180€/Jahr</li>
+                      <li><strong>HEK:</strong> 30€ pro Sitzung, bis zu 90€/Jahr</li>
+                      <li><strong>AOK Rheinland/Hamburg:</strong> nur über das Bonusprogramm Vital+</li>
+                      <li><strong>Barmer:</strong> nur über das Bonusprogramm</li>
                     </ul>
                   </div>
                 </div>
                 <p className="text-sm mt-4">
-                  <strong>Wichtig:</strong> Die Erstattungsmodalitäten ändern sich regelmäßig. Bitte informieren Sie sich vorab bei Ihrer Krankenkasse über die aktuellen Bedingungen.
+                  <strong>Wichtig:</strong> Stand Juli 2026, die Bedingungen ändern sich regelmäßig. Bitte fragen Sie vorab bei Ihrer Krankenkasse nach. <a href="/blog/osteopathie-hamburg-krankenkasse-erstattung-2026/" className="underline">Ausführliche Übersicht mit Quellen</a>
                 </p>
               </div>
 
@@ -918,7 +916,7 @@ export default function WasIstOsteopathiePage() {
                   <span className="text-slate-400 group-open:rotate-180 transition-transform duration-300 flex-shrink-0">▼</span>
                 </summary>
                 <p className="mt-4 text-slate-700 leading-normal pl-11">
-                  Eine osteopathische Behandlung kostet in meiner Praxis 150 Euro und dauert 45-60 Minuten. Der Preis gilt für Erst- und Folgebehandlungen. Viele private Krankenversicherungen übernehmen die Kosten vollständig. Auch zahlreiche gesetzliche Krankenkassen wie TK, Barmer, DAK und AOK bezuschussen osteopathische Behandlungen mit 30-60 Euro pro Sitzung. Informieren Sie sich bei Ihrer Krankenkasse über die genauen Erstattungsmodalitäten.
+                  Eine osteopathische Behandlung kostet in meiner Praxis 150 Euro und dauert 45-60 Minuten. Der Preis gilt für Erst- und Folgebehandlungen. Viele private Krankenversicherungen übernehmen die Kosten vollständig. Viele gesetzliche Krankenkassen zahlen einen festen Zuschuss von meist 30-40 Euro pro Sitzung, zum Beispiel TK und DAK mit je 40 Euro. Informieren Sie sich bei Ihrer Krankenkasse über die genauen Erstattungsmodalitäten.
                 </p>
               </details>
 
@@ -957,7 +955,7 @@ export default function WasIstOsteopathiePage() {
                   <span className="text-slate-400 group-open:rotate-180 transition-transform duration-300 flex-shrink-0">▼</span>
                 </summary>
                 <p className="mt-4 text-slate-700 leading-normal pl-11">
-                  Private Krankenversicherungen übernehmen in der Regel die Kosten vollständig, wenn eine ärztliche Verordnung vorliegt. Viele gesetzliche Krankenkassen bezuschussen osteopathische Behandlungen mit 30-60 Euro pro Sitzung (meist 3-6 Sitzungen pro Jahr). Zu den erstattenden Kassen gehören unter anderem: TK (Techniker Krankenkasse), Barmer, DAK, AOK, IKK, KKH und BKK. Die genauen Konditionen variieren je nach Kasse. Bitte informieren Sie sich vorab bei Ihrer Krankenkasse über die Erstattungsmöglichkeiten und erforderlichen Unterlagen.
+                  Private Krankenversicherungen übernehmen in der Regel die Kosten vollständig, wenn eine ärztliche Verordnung vorliegt. Viele gesetzliche Krankenkassen bezuschussen osteopathische Behandlungen mit meist 30-40 Euro pro Sitzung (3-4 Sitzungen pro Jahr), zum Beispiel TK, DAK, HEK und hkk. Barmer und AOK zahlen nur über ein Bonusprogramm. Die genauen Konditionen variieren je nach Kasse. Bitte informieren Sie sich vorab bei Ihrer Krankenkasse über die Erstattungsmöglichkeiten und erforderlichen Unterlagen.
                 </p>
               </details>
 

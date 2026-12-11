@@ -8,7 +8,7 @@ import SiteFooter from "@/app/(site)/components/SiteFooter";
 export const metadata: Metadata = {
   title: "Osteopathie Kosten Hamburg | Was kostet ein Osteopath?",
   description:
-    "Osteopathie Hamburg: 150€/45-60 Min. ✓ Kassenzuschuss 40-60€ ✓ Private Erstattung ✓ Transparente Preise & Behandlungsablauf ⭐ Jetzt informieren!",
+    "Osteopathie Hamburg: 150€/45-60 Min. ✓ Kassenzuschuss 30-40€ ✓ Private Erstattung ✓ Transparente Preise & Behandlungsablauf ⭐ Jetzt informieren!",
   keywords: [
     "Osteopathie Kosten Hamburg",
     "Was kostet Osteopathie Hamburg",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Osteopathie Kosten Hamburg | Was kostet ein Osteopath?",
     description:
-      "150€/Behandlung ✓ Kassenzuschuss 40-60€ ✓ Private Erstattung ✓ Transparente Preise ⭐",
+      "150€/Behandlung ✓ Kassenzuschuss 30-40€ ✓ Private Erstattung ✓ Transparente Preise ⭐",
     url: "/osteopathie-kosten-hamburg",
     siteName: "Osteopathie Hamburg - Joshua Alsen",
     images: [
@@ -56,7 +56,7 @@ const faqs = [
   {
     question: "Übernimmt die Krankenkasse Osteopathie-Kosten in Hamburg?",
     answer:
-      "Ja, viele private Krankenkassen übernehmen die vollen Kosten. Gesetzliche Kassen bezuschussen oft mit 40-60€ pro Sitzung (meist 3-6 Sitzungen pro Jahr).",
+      "Ja, viele private Krankenkassen übernehmen die vollen Kosten. Gesetzliche Kassen bezuschussen meist mit 30-40€ pro Sitzung für 3-4 Sitzungen im Jahr; Barmer und AOK nur über ein Bonusprogramm.",
   },
   {
     question: "Warum kostet Osteopathie mehr als Physiotherapie?",
@@ -133,7 +133,7 @@ export default function OsteopathieKostenHamburgPage() {
               <p className="text-xl sm:text-2xl text-slate-600 leading-relaxed mb-8">
                 Transparente Preise, faire Behandlung: 150€ für 45-60 Minuten
                 intensive osteopathische Betreuung. Viele Krankenkassen
-                erstatten 40-60€ pro Sitzung.
+                erstatten meist 30-40€ pro Sitzung.
               </p>
             </div>
 
@@ -243,10 +243,10 @@ export default function OsteopathieKostenHamburgPage() {
                       Gesetzliche Krankenkassen
                     </h3>
                     <p className="text-slate-700 mb-3">
-                      <strong className="text-blue-600">40-60€ Zuschuss</strong> pro Sitzung
+                      <strong className="text-blue-600">30-40€ Zuschuss</strong> pro Sitzung
                     </p>
                     <p className="text-slate-600 text-sm">
-                      Viele gesetzliche Kassen bezuschussen 3-6 Sitzungen pro Jahr.
+                      Viele gesetzliche Kassen bezuschussen 3-4 Sitzungen pro Jahr.
                       Oft ist eine ärztliche Empfehlung erforderlich.
                     </p>
                   </div>
@@ -262,18 +262,18 @@ export default function OsteopathieKostenHamburgPage() {
               <div className="grid sm:grid-cols-3 gap-3 text-slate-700 mb-4">
                 <div>✓ Techniker Krankenkasse (TK)</div>
                 <div>✓ DAK-Gesundheit</div>
-                <div>✓ Barmer</div>
-                <div>✓ AOK Rheinland/Hamburg</div>
-                <div>✓ IKK Classic</div>
-                <div>✓ BKK (verschiedene)</div>
                 <div>✓ HEK</div>
-                <div>✓ KKH</div>
                 <div>✓ hkk</div>
+                <div>✓ Barmer (nur Bonusprogramm)</div>
+                <div>✓ AOK Rheinland/Hamburg (nur Bonusprogramm)</div>
               </div>
               <p className="text-sm text-slate-600">
                 <strong>Wichtig:</strong> Erstattungsbeträge können variieren.
                 Informieren Sie sich bitte vorab bei Ihrer Krankenkasse über die
                 aktuellen Konditionen.
+              </p>
+              <p className="text-sm text-slate-600 mt-2">
+                <Link href="/blog/osteopathie-hamburg-krankenkasse-erstattung-2026/" className="underline">Beträge je Kasse im Überblick</Link>
               </p>
             </div>
           </div>
@@ -382,14 +382,14 @@ export default function OsteopathieKostenHamburgPage() {
                 <h3 className="text-lg font-semibold text-slate-900 mb-4 font-epilogue">
                   Gesetzlich (mit Zuschuss)
                 </h3>
-                <div className="text-4xl font-bold text-blue-600 mb-2">90-110€</div>
+                <div className="text-4xl font-bold text-blue-600 mb-2">110-120€</div>
                 <p className="text-slate-600 text-sm mb-4">
-                  Nach Kassenerstattung (40-60€)
+                  Nach Kassenerstattung (30-40€)
                 </p>
                 <div className="text-xs text-slate-500">
                   Sie zahlen: 150€<br />
-                  Erstattung: ~40-60€<br />
-                  <strong>Effektiv: 90-110€</strong>
+                  Erstattung: ~30-40€<br />
+                  <strong>Effektiv: 110-120€</strong>
                 </div>
               </div>
 

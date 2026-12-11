@@ -53,7 +53,7 @@ const faqItems = [
   {
     question: "Wie lange dauert eine Behandlung und was kostet sie?",
     answer:
-      "Eine osteopathische Behandlung bei mir dauert 45-60 Minuten und kostet 150€. Wie viele Sitzungen sinnvoll sind, hängt vom individuellen Befund ab und besprechen wir nach der ersten Untersuchung – der Verlauf ist immer individuell. Die Rechnung können Sie bei Ihrer Krankenkasse zur Erstattung einreichen – viele Kassen bezuschussen mit 30-60€ pro Sitzung.",
+      "Eine osteopathische Behandlung bei mir dauert 45-60 Minuten und kostet 150€. Wie viele Sitzungen sinnvoll sind, hängt vom individuellen Befund ab und besprechen wir nach der ersten Untersuchung – der Verlauf ist immer individuell. Die Rechnung können Sie bei Ihrer Krankenkasse zur Erstattung einreichen – viele Kassen bezuschussen mit meist 30-40€ pro Sitzung.",
   },
   {
     question: "Wo in Hamburg finde ich Ihre Praxen?",

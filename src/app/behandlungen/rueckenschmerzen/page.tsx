@@ -75,7 +75,7 @@ export default function RueckenschmerzenPage() {
           {
             question: "Übernimmt die Krankenkasse die Kosten für Osteopathie bei Rückenschmerzen?",
             answer:
-              "Viele private Krankenkassen übernehmen die vollen Kosten. Auch einige gesetzliche Krankenkassen beteiligen sich an osteopathischen Behandlungen (oft 3-6 Sitzungen pro Jahr mit Zuschuss von 40-60€). Informieren Sie sich vorab bei Ihrer Kasse über die genauen Erstattungsmodalitäten.",
+              "Viele private Krankenkassen übernehmen die vollen Kosten. Auch einige gesetzliche Krankenkassen beteiligen sich an osteopathischen Behandlungen (meist 30-40€ pro Sitzung für 3-4 Sitzungen im Jahr). Informieren Sie sich vorab bei Ihrer Kasse über die genauen Erstattungsmodalitäten.",
           },
           {
             question: "Wie viele Behandlungen brauche ich bei Rückenschmerzen?",
@@ -691,9 +691,8 @@ export default function RueckenschmerzenPage() {
                 <p className="mt-4 text-slate-700 leading-relaxed pl-11">
                   Viele private Krankenkassen übernehmen die vollen Kosten.
                   Auch einige gesetzliche Krankenkassen beteiligen sich an
-                  osteopathischen Behandlungen (oft 3-6 Sitzungen pro Jahr mit
-                  Zuschuss von 40-60€). Informieren Sie sich vorab bei Ihrer
-                  Kasse über die genauen Erstattungsmodalitäten.
+                  osteopathischen Behandlungen (meist 30-40€ pro Sitzung für 3-4 Sitzungen im Jahr).{" "}
+                  <a href="/blog/osteopathie-hamburg-krankenkasse-erstattung-2026/" className="underline">Was die Hamburger Kassen zahlen</a>.
                 </p>
               </details>
 

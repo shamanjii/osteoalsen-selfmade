@@ -79,7 +79,7 @@ const faqData = {
     },
     {
       question: 'Was kostet die osteopathische Behandlung von Nackenschmerzen?',
-      answer: 'Eine osteopathische Behandlung kostet 150 Euro und dauert 45-60 Minuten. Die Erstbehandlung ermöglicht eine ausführliche Anamnese und umfassende Untersuchung. Viele gesetzliche Krankenkassen bezuschussen osteopathische Behandlungen mit 20-60 Euro pro Sitzung (meist 3-6 Sitzungen pro Jahr). Private Krankenversicherungen übernehmen die Kosten in der Regel vollständig.'
+      answer: 'Eine osteopathische Behandlung kostet 150 Euro und dauert 45-60 Minuten. Die Erstbehandlung ermöglicht eine ausführliche Anamnese und umfassende Untersuchung. Viele gesetzliche Krankenkassen bezuschussen osteopathische Behandlungen mit meist 30-40 Euro pro Sitzung (3-4 Sitzungen pro Jahr). Private Krankenversicherungen übernehmen die Kosten in der Regel vollständig.'
     },
     {
       question: 'Können auch Kopfschmerzen von der HWS kommen?',

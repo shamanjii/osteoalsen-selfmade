@@ -125,7 +125,7 @@ export default function BehandlungenPage() {
           {
             question: "Welche Krankenkassen übernehmen die Kosten?",
             answer:
-              "Viele private Krankenkassen übernehmen die vollen Kosten. Auch einige gesetzliche Krankenkassen beteiligen sich an osteopathischen Behandlungen (oft 3-6 Sitzungen pro Jahr mit Zuschuss von 40-60€). Informieren Sie sich vorab bei Ihrer Kasse.",
+              "Viele private Krankenkassen übernehmen die vollen Kosten. Auch einige gesetzliche Krankenkassen beteiligen sich an osteopathischen Behandlungen (meist 30-40€ pro Sitzung für 3-4 Sitzungen im Jahr). Informieren Sie sich vorab bei Ihrer Kasse.",
           },
           {
             question: "Ist Osteopathie für jedes Alter geeignet?",
