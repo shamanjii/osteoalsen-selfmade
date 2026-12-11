@@ -393,16 +393,16 @@ Wenn mehrere dieser Punkte auf Sie zutreffen, ist eine ärztliche Abklärung (Sc
 
 ## Was Sie in meiner Praxis erwartet (Burnout-Behandlung)
 
-### Ersttermin (75 Minuten)
+### Ersttermin (45-60 Minuten)
 
-**1. Burnout-spezifische Anamnese (20 Min)**
+**1. Burnout-spezifische Anamnese**
 - Verlauf der Erschöpfung (Beginn, Auslöser, Verlauf)
 - Schlafqualität (detailliert: Einschlafzeit, Durchschlafprobleme, Morgen-Befinden)
 - Stresslevel & Lebenssituation
 - Aktuelle Behandlungen (Psychotherapie, Medikamente)
 - Neurovegetative Symptome (Herzrasen, Schwindel, Magen-Darm)
 
-**2. Funktionelle Untersuchung (25 Min)**
+**2. Funktionelle Untersuchung**
 - **HRV-Messung:** Herzratenvariabilität (Vagusnerv-Ton)
 - **Kraniosakrale Untersuchung:** CSF-Pulsation (Rhythmus, Amplitude, Symmetrie)
 - **HWS-Mobilität:** Atlanto-occipitale Region (C0-C2)
@@ -411,19 +411,19 @@ Wenn mehrere dieser Punkte auf Sie zutreffen, ist eine ärztliche Abklärung (Sc
 - **Zwerchfell:** Atemexkursion (Vagusnerv-Indikator)
 - **Viszerale Palpation:** Darm, Leber (Darm-Hirn-Achse)
 
-**3. Behandlung (25 Min)**
+**3. Behandlung**
 - Kraniosakrale Behandlung (CSF-Flow)
 - Vagusnerv-Stimulation (suboccipital, Foramen jugulare)
 - HWS-Mobilisation (C0-C2)
 - Zwerchfell-Release
 
-**4. Nachbesprechung & Heimprotokoll (5 Min)**
+**4. Nachbesprechung & Heimprotokoll**
 - Befunde & Prognose
 - Behandlungsplan (meist 6-10 Sitzungen über 3 Monate)
 - Schlaf-Optimierung (individualisiert)
 - Vagusnerv-Übungen für zu Hause
 
-### Folgebehandlungen (60 Min)
+### Folgebehandlungen (45-60 Min)
 
 - Verlaufskontrolle (Schlaf, Brain Fog, Energie-Level)
 - Vertiefte kraniosakrale Arbeit

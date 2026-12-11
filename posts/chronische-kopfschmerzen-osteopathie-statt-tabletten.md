@@ -471,7 +471,7 @@ Neben osteopathischer Behandlung können Sie **sofort** beginnen:
 
 ## Was Sie in meiner Praxis erwartet
 
-### Ersttermin (60 Minuten)
+### Ersttermin (45-60 Minuten)
 
 **1. Ausführliche Anamnese (15 Min)**
 - Kopfschmerz-Verlauf (Beginn, Häufigkeit, Charakter)
@@ -614,7 +614,7 @@ Neben osteopathischer Behandlung können Sie **sofort** beginnen:
 
 ### 7. Was kostet die Behandlung?
 
-**Antwort:** 150 EUR pro Sitzung (60 Min)
+**Antwort:** 150 EUR pro Sitzung (45-60 Min)
 
 **Gesamt (Erstbehandlung 8-12 Wochen):**
 - 6-10 Sitzungen = 900-1.500 EUR

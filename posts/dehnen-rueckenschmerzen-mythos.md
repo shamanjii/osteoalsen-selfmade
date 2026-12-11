@@ -472,7 +472,7 @@ Ihr Physiotherapeut sagt: „Bleiben Sie dran, das braucht Zeit."
 
 ## Was Sie in meiner Praxis erwartet (Rückenschmerzen)
 
-### Ersttermin (60 Min)
+### Ersttermin (45-60 Min)
 
 **1. Detaillierte Anamnese (15 Min)**
 - Seit wann Schmerzen?

@@ -621,7 +621,7 @@ Als VFO-zertifizierter Osteopath in Hamburg (Rotherbaum & Eimsbüttel) behandle 
 - **Rotherbaum:** Rappstraße 7, 20146 Hamburg
 - **Eimsbüttel:** Stresemannallee 118, Hamburg
 
-**Erstbehandlung:** 60 Min intensive osteopathische Untersuchung + Behandlung + Übungsplan
+**Erstbehandlung:** 45-60 Min intensive osteopathische Untersuchung + Behandlung + Übungsplan
 
 ---
 

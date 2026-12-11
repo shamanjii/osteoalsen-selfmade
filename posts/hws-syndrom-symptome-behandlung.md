@@ -522,7 +522,7 @@ In meiner Praxis behandle ich das HWS-Syndrom nicht nur dort, wo es wehtut, sond
 3. **Übungen starten:** Kinn-Tucks und Schulterblatt-Squeeze (siehe oben)
 4. **Termin vereinbaren:** Wenn keine Besserung nach 2 Wochen eintritt
 
-In meiner Praxis in Hamburg behandle ich regelmäßig Patienten mit HWS-Syndrom. Die erste Sitzung (60 Minuten) umfasst:
+In meiner Praxis in Hamburg behandle ich regelmäßig Patienten mit HWS-Syndrom. Die erste Sitzung (45-60 Minuten) umfasst:
 - Ausführliche Anamnese
 - Ganzheitliche körperliche Untersuchung
 - Erste Behandlung
@@ -577,7 +577,7 @@ Das **HWS-Syndrom** ist der Oberbegriff für alle Beschwerden der Halswirbelsäu
 ### Was kostet die osteopathische Behandlung?
 
 **In meiner Praxis:**
-- 150 Euro pro Sitzung (Erst- und Folgebehandlung)
+- 150 Euro pro Sitzung (45-60 Minuten, Erst- und Folgebehandlung)
 
 **Kostenübernahme:**
 - Viele gesetzliche Krankenkassen bezuschussen Osteopathie meist mit einem festen Betrag von 30-40 Euro pro Sitzung ([Details je Kasse](/blog/osteopathie-hamburg-krankenkasse-erstattung-2026/))

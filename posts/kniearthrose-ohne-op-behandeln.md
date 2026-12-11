@@ -330,16 +330,16 @@ Der osteopathische Ansatz arbeitet daher **nicht am Knorpel selbst** — der lä
 
 ## Was Sie in meiner Praxis erwartet (Kniearthrose-Behandlung)
 
-### Ersttermin (75 Minuten)
+### Ersttermin (45-60 Minuten)
 
-**1. Arthrose-spezifische Anamnese (20 Min):**
+**1. Arthrose-spezifische Anamnese:**
 - Schmerzentwicklung (seit wann? Progression?)
 - Röntgenbefunde/MRT (Arthrose-Grad)
 - Bisherige Behandlungen (Physiotherapie, Infiltrationen, Medikamente)
 - OP-Empfehlung vorhanden?
 - Alltagseinschränkungen (Treppen, Sport, Schlaf)
 
-**2. Biomechanische Untersuchung (25 Min):**
+**2. Biomechanische Untersuchung:**
 - **Ganganalyse:** Videoanalyse (optional)
 - **Gelenkachsen-Check:** Hüfte, Knie, Sprunggelenk
 - **Muskeltest:** Quadrizeps-Kraft (Dynamometer), Gluteus-Schwäche
@@ -347,13 +347,13 @@ Der osteopathische Ansatz arbeitet daher **nicht am Knorpel selbst** — der lä
 - **Faszien-Palpation:** IT-Band, Pes anserinus
 - **Knie-Palpation:** Gelenkerguss? Baker-Zyste? Krepitation?
 
-**3. Behandlung (25 Min):**
+**3. Behandlung:**
 - Hüft-/Becken-Mobilisation (primäre Dysfunktion)
 - Knie-Traktions-Mobilisation (Druckentlastung)
 - IT-Band Faszien-Release
 - Quadrizeps-Aktivierung (MET)
 
-**4. Heimübungs-Programm (5 Min):**
+**4. Heimübungs-Programm:**
 - Individuell angepasste Übungen (Video per Mail)
 - Trainingsplan (Kraft + Dehnung)
 - Dos & Don'ts (Was verschlimmert Arthrose?)

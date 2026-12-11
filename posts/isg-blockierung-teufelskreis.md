@@ -294,9 +294,9 @@ author: "Admin"
 3. **ISG-Behandlung** (sekundär) – oft löst sich Blockierung nach Ursachen-Behandlung von selbst
 
 **Typischer Behandlungsplan:**
-- **Sitzung 1 (60 Min):** Diagnose + erste Ursachen-Behandlung + ISG-Korrektur
-- **Sitzung 2-4 (je 45 Min):** Vertiefte Ursachen-Behandlung
-- **Sitzung 5-6 (je 45 Min):** Stabilisation, Übungskorrektur
+- **Sitzung 1 (45-60 Min):** Diagnose + erste Ursachen-Behandlung + ISG-Korrektur
+- **Sitzung 2-4 (je 45-60 Min):** Vertiefte Ursachen-Behandlung
+- **Sitzung 5-6 (je 45-60 Min):** Stabilisation, Übungskorrektur
 - **Follow-up:** Nach 4-6 Wochen Check, dann alle 3-6 Monate präventiv
 
 ---
@@ -489,7 +489,7 @@ Viele denken, sie haben eine ISG-Blockierung – aber es ist die [Lendenwirbels�
 
 ## Was Sie in meiner Praxis erwartet (ISG-Blockierung)
 
-### Ersttermin (60 Min)
+### Ersttermin (45-60 Min)
 
 **Anamnese (15 Min):**
 - Seit wann Blockierungen?

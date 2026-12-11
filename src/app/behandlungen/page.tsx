@@ -7,7 +7,7 @@ import FAQSchema from "@/components/FAQSchema";
 export const metadata: Metadata = {
   title: "Osteopathie Behandlungen Hamburg | Joshua Alsen",
   description:
-    "Osteopath Hamburg ✓ VFO-zertifiziert ✓ Rücken, Kopf, Verdauung, Sport ✓ 60 Min. ✓ Kassenzuschuss ⭐ Jetzt Termin buchen!",
+    "Osteopath Hamburg ✓ VFO-zertifiziert ✓ Rücken, Kopf, Verdauung, Sport ✓ 45-60 Min. ✓ Kassenzuschuss ⭐ Jetzt Termin buchen!",
   keywords: [
     "Osteopathie Hamburg",
     "Osteopath Rotherbaum",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Osteopathische Behandlungen Hamburg | Joshua Alsen",
     description:
-      "Osteopath Hamburg ✓ VFO-zertifiziert ✓ Rückenschmerzen, Kopfschmerzen, Verdauung, Sport & mehr ✓ 60 Min. Behandlung ✓ 2 Standorte ✓ Kassenzuschuss ⭐ Jetzt Termin buchen!",
+      "Osteopath Hamburg ✓ VFO-zertifiziert ✓ Rückenschmerzen, Kopfschmerzen, Verdauung, Sport & mehr ✓ 45-60 Min. Behandlung ✓ 2 Standorte ✓ Kassenzuschuss ⭐ Jetzt Termin buchen!",
     url: "/behandlungen",
     siteName: "Osteopathie Hamburg - Joshua Alsen",
     images: [
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Osteopathische Behandlungen Hamburg",
     description:
-      "Osteopath Hamburg ✓ VFO-zertifiziert ✓ Rücken, Kopf, Verdauung & mehr ✓ 60 Min. ✓ 2 Standorte ✓ Kassenzuschuss möglich ⭐",
+      "Osteopath Hamburg ✓ VFO-zertifiziert ✓ Rücken, Kopf, Verdauung & mehr ✓ 45-60 Min. ✓ 2 Standorte ✓ Kassenzuschuss möglich ⭐",
     images: ["/assets/joshua-alsen-osteopath-hamburg-twitter.webp"],
   },
 };

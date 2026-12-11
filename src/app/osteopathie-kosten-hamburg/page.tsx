@@ -8,7 +8,7 @@ import SiteFooter from "@/app/(site)/components/SiteFooter";
 export const metadata: Metadata = {
   title: "Osteopathie Kosten Hamburg | Was kostet ein Osteopath?",
   description:
-    "Osteopathie Hamburg: 150€/60 Min. ✓ Kassenzuschuss 40-60€ ✓ Private Erstattung ✓ Transparente Preise & Behandlungsablauf ⭐ Jetzt informieren!",
+    "Osteopathie Hamburg: 150€/45-60 Min. ✓ Kassenzuschuss 40-60€ ✓ Private Erstattung ✓ Transparente Preise & Behandlungsablauf ⭐ Jetzt informieren!",
   keywords: [
     "Osteopathie Kosten Hamburg",
     "Was kostet Osteopathie Hamburg",
@@ -66,7 +66,7 @@ const faqs = [
   {
     question: "Wie läuft die Erstbehandlung ab?",
     answer:
-      "Die Erstbehandlung beginnt mit einem ausführlichen Anamnesegespräch (15-20 Min.), gefolgt von einer körperlichen Untersuchung (10-15 Min.), der osteopathischen Behandlung (25-30 Min.) und einer Nachbesprechung. Insgesamt dauert die Sitzung 60 Minuten.",
+      "Die Erstbehandlung beginnt mit einem ausführlichen Anamnesegespräch (15-20 Min.), gefolgt von einer körperlichen Untersuchung (10-15 Min.), der osteopathischen Behandlung (25-30 Min.) und einer Nachbesprechung. Insgesamt dauert die Sitzung 45-60 Minuten.",
   },
   {
     question: "Wie viele Behandlungen sind in der Regel nötig?",
@@ -131,7 +131,7 @@ export default function OsteopathieKostenHamburgPage() {
                 Osteopathie Kosten in Hamburg
               </h1>
               <p className="text-xl sm:text-2xl text-slate-600 leading-relaxed mb-8">
-                Transparente Preise, faire Behandlung: 150€ für 60 Minuten
+                Transparente Preise, faire Behandlung: 150€ für 45-60 Minuten
                 intensive osteopathische Betreuung. Viele Krankenkassen
                 erstatten 40-60€ pro Sitzung.
               </p>
@@ -427,7 +427,7 @@ export default function OsteopathieKostenHamburgPage() {
                   </div>
                   <div>
                     <h3 className="text-2xl font-semibold text-slate-900 mb-3 font-epilogue">
-                      Erstbehandlung (60 Minuten)
+                      Erstbehandlung (45-60 Minuten)
                     </h3>
                     <div className="space-y-3 text-slate-700">
                       <div>
@@ -473,7 +473,7 @@ export default function OsteopathieKostenHamburgPage() {
                   </div>
                   <div>
                     <h3 className="text-2xl font-semibold text-slate-900 mb-3 font-epilogue">
-                      Folgebehandlungen (45-50 Minuten)
+                      Folgebehandlungen (45-60 Minuten)
                     </h3>
                     <p className="text-slate-700 mb-3">
                       Bei Folgeterminen liegt der Fokus auf der Behandlung. Wir
@@ -604,7 +604,7 @@ export default function OsteopathieKostenHamburgPage() {
                 Investieren Sie in Ihre Gesundheit
               </h2>
               <p className="text-xl mb-8 text-slate-200 font-light">
-                150€ für 60 Minuten intensive osteopathische Betreuung.
+                150€ für 45-60 Minuten intensive osteopathische Betreuung.
                 Transparente Preise, faire Behandlung.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -418,7 +418,7 @@ Eine "gelöste" Blockierung kann wiederkommen, wenn die Muskulatur sie nicht sta
 2. **Schreibtisch-Ergonomie** prüfen (Monitor-Höhe!)
 3. **Termin** zur osteopathischen Untersuchung buchen
 
-In meiner Praxis in Hamburg behandle ich regelmäßig [Nackenschmerzen](/behandlungen/nackenschmerzen/). Die erste Sitzung dauert 60 Minuten und beinhaltet:
+In meiner Praxis in Hamburg behandle ich regelmäßig [Nackenschmerzen](/behandlungen/nackenschmerzen/). Die erste Sitzung dauert 45-60 Minuten und beinhaltet:
 - Ausführliche Anamnese (Vorgeschichte, Unfälle, Arbeitsplatz)
 - Strukturelle Untersuchung (HWS, Atlas, Schultern, [Kiefergelenk](/behandlungen/kopfschmerzen-migraene/))
 - Bewegungstests (Rotation, Neigung, Flexion/Extension)
@@ -492,7 +492,7 @@ In meiner Praxis in Hamburg behandle ich regelmäßig [Nackenschmerzen](/behandl
 - Je nach Tarif: 80-100% der Kosten
 
 **Kosten in meiner Praxis:**
-- 150€ pro Sitzung (Erst- und Folgebehandlung)
+- 150€ pro Sitzung (45-60 Min., Erst- und Folgebehandlung)
 
 ---
 

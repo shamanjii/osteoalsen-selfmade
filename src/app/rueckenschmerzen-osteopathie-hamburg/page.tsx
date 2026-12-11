@@ -7,7 +7,7 @@ import FAQSchema from "@/components/FAQSchema";
 
 export const metadata: Metadata = {
   title: "Rückenschmerzen Hamburg | Osteopath - Joshua Alsen",
-  description: "Osteopathie bei Rückenschmerzen in Hamburg ✓ Kurzfristige Termine ✓ 60 Min. Behandlungszeit ✓ Rotherbaum & Eimsbüttel ✓ Termin online buchen.",
+  description: "Osteopathie bei Rückenschmerzen in Hamburg ✓ Kurzfristige Termine ✓ 45-60 Min. Behandlungszeit ✓ Rotherbaum & Eimsbüttel ✓ Termin online buchen.",
   keywords: [
     "Rückenschmerzen behandeln Hamburg",
     "Akute Rückenschmerzen Hamburg",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Rückenschmerzen Hamburg | Osteopathische Behandlung beim Osteopathen",
-    description: "Osteopathische Behandlung bei Rückenschmerzen in Hamburg. Kurzfristige Termine in Rotherbaum & Eimsbüttel. 60 Minuten individuelle Behandlungszeit.",
+    description: "Osteopathische Behandlung bei Rückenschmerzen in Hamburg. Kurzfristige Termine in Rotherbaum & Eimsbüttel. 45-60 Minuten individuelle Behandlungszeit.",
     url: "https://www.osteoalsen.de/rueckenschmerzen-osteopathie-hamburg",
     siteName: "Osteopathie Hamburg - Joshua Alsen",
     locale: "de_DE",
@@ -53,7 +53,7 @@ const faqItems = [
   {
     question: "Wie lange dauert eine Behandlung und was kostet sie?",
     answer:
-      "Eine osteopathische Behandlung bei mir dauert 60 Minuten und kostet 150€. Wie viele Sitzungen sinnvoll sind, hängt vom individuellen Befund ab und besprechen wir nach der ersten Untersuchung – der Verlauf ist immer individuell. Die Rechnung können Sie bei Ihrer Krankenkasse zur Erstattung einreichen – viele Kassen bezuschussen mit 30-60€ pro Sitzung.",
+      "Eine osteopathische Behandlung bei mir dauert 45-60 Minuten und kostet 150€. Wie viele Sitzungen sinnvoll sind, hängt vom individuellen Befund ab und besprechen wir nach der ersten Untersuchung – der Verlauf ist immer individuell. Die Rechnung können Sie bei Ihrer Krankenkasse zur Erstattung einreichen – viele Kassen bezuschussen mit 30-60€ pro Sitzung.",
   },
   {
     question: "Wo in Hamburg finde ich Ihre Praxen?",
@@ -68,7 +68,7 @@ const faqItems = [
   {
     question: "Was unterscheidet Ihre Behandlung von einer Massage oder Physiotherapie?",
     answer:
-      "Osteopathie ist ein eigenständiger manualtherapeutischer Ansatz mit einer ganzheitlichen Sichtweise auf den Körper. In der Untersuchung schaue ich nicht nur auf die schmerzende Region, sondern auch auf mögliche funktionelle Zusammenhänge mit Becken, inneren Organen und Faszien. Eine Sitzung dauert bei mir 60 Minuten und besteht aus Anamnese, Untersuchung und manueller Behandlung. Physiotherapie und Massage haben jeweils eigene Schwerpunkte und können je nach Beschwerdebild sinnvoll ergänzend eingesetzt werden.",
+      "Osteopathie ist ein eigenständiger manualtherapeutischer Ansatz mit einer ganzheitlichen Sichtweise auf den Körper. In der Untersuchung schaue ich nicht nur auf die schmerzende Region, sondern auch auf mögliche funktionelle Zusammenhänge mit Becken, inneren Organen und Faszien. Eine Sitzung dauert bei mir 45-60 Minuten und besteht aus Anamnese, Untersuchung und manueller Behandlung. Physiotherapie und Massage haben jeweils eigene Schwerpunkte und können je nach Beschwerdebild sinnvoll ergänzend eingesetzt werden.",
   },
   {
     question: "Gibt es Parkmöglichkeiten an Ihren Standorten?",
@@ -829,7 +829,7 @@ export default function RueckenschmerzenOsteopathiePage() {
               </h2>
               <p className="mx-auto mt-4 max-w-2xl text-lg text-teal-50">
                 Buchen Sie Ihren Termin für eine ganzheitliche osteopathische
-                Behandlung in Hamburg. Ich nehme mir 60 Minuten Zeit für Sie.
+                Behandlung in Hamburg. Ich nehme mir 45-60 Minuten Zeit für Sie.
               </p>
               <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
                 <Link

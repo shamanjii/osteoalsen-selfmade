@@ -328,7 +328,7 @@ Viele Sportler kehren zu früh zurück – oder glauben, vollständig geheilt zu
 
 ## Was Sie in meiner Praxis erwartet (Sportverletzungen)
 
-### Ersttermin (60 Minuten)
+### Ersttermin (45-60 Minuten)
 
 **1. Sport-Anamnese (15 Min)**
 - Art der Verletzung, Unfallhergang
@@ -358,7 +358,7 @@ Viele Sportler kehren zu früh zurück – oder glauben, vollständig geheilt zu
 - Do's & Don'ts für nächste Tage
 - Return-to-Sport-Timeline
 
-### Folgebehandlungen (45 Min)
+### Folgebehandlungen (45-60 Min)
 
 - Verlaufskontrolle (Schwellung, Beweglichkeit, Schmerz)
 - Vertiefte Behandlung

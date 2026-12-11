@@ -514,7 +514,7 @@ Gehen Sie diese Checkliste heute noch durch:
 
 ## Was Sie in meiner Praxis erwartet (Schreibtisch-Beschwerden)
 
-### Ersttermin (60 Min)
+### Ersttermin (45-60 Min)
 
 **Arbeitsplatz-Anamnese:**
 - Wie ist Ihr Schreibtisch eingerichtet? (Fotos gerne mitbringen!)
@@ -539,7 +539,7 @@ Gehen Sie diese Checkliste heute noch durch:
 - Übungen (3-5 Übungen, 5-10 Min/Tag)
 - Behandlungsplan (meist 3-5 Sitzungen)
 
-### Folgebehandlungen (45 Min)
+### Folgebehandlungen (45-60 Min)
 
 - Verlaufskontrolle
 - Vertiefte Behandlung

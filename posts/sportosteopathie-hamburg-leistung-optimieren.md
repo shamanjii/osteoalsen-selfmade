@@ -660,7 +660,7 @@ Es ist ein **Optimierungs-Tool** – das letzte Prozent herausholen.
 In meiner Praxis in [Hamburg-Rotherbaum](/) biete ich [Sportosteopathie](/behandlungen/sportosteopathie/) speziell für ambitionierte Sportler:
 
 **Was Sie erwarten können:**
-- ✅ **Ausführliche Bewegungsanalyse** (60 Min. Ersttermin)
+- ✅ **Ausführliche Bewegungsanalyse** (45-60 Min. Ersttermin)
 - ✅ **Individuelle Behandlung**: Kein Standard-Protokoll, sondern auf Ihre Sportart abgestimmt
 - ✅ **Performance-Fokus**: Nicht nur Schmerzfreiheit, sondern Leistungsoptimierung
 - ✅ **Eigenübungs-Programm**: Sie bleiben zwischen Terminen aktiv

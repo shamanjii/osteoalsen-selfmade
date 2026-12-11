@@ -459,9 +459,9 @@ Der osteopathische Ansatz arbeitet daher nicht nur am Gelenk selbst, sondern an 
 
 ## Was Sie in meiner Praxis erwartet (Hüftschmerz-Behandlung)
 
-### Ersttermin (75 Minuten)
+### Ersttermin (45-60 Minuten)
 
-**1. Hüft-spezifische Anamnese (20 Min):**
+**1. Hüft-spezifische Anamnese:**
 - Schmerzcharakter, -lokalisation (Leiste? Gesäß? Oberschenkel?)
 - Beginn: plötzlich oder schleichend?
 - Röntgen-/MRT-Befunde (bitte mitbringen!)
@@ -469,7 +469,7 @@ Der osteopathische Ansatz arbeitet daher nicht nur am Gelenk selbst, sondern an 
 - Bisherige Behandlungen (Physiotherapie, Infiltrationen, OP-Empfehlung?)
 - Alltagseinschränkungen (Treppen, Socken anziehen, Gehen)
 
-**2. Osteopathische Untersuchung (25 Min):**
+**2. Osteopathische Untersuchung:**
 - **Ganganalyse:** Hinken? Schonhaltung? Beckenbewegung?
 - **Becken-Check:** ISG-Mobilität, Beckenschiefstand, Beinlänge
 - **Hüft-Beweglichkeitstest:**
@@ -485,14 +485,14 @@ Der osteopathische Ansatz arbeitet daher nicht nur am Gelenk selbst, sondern an 
   - Piriformis-Triggerpunkt (FAIR-Test)
 - **Faszien-Palpation:** IT-Band, Iliopsoas, Adduktoren
 
-**3. Behandlung (25 Min):**
+**3. Behandlung:**
 - ISG-/Becken-Mobilisierung (Priorität!)
 - LWS-Mobilisierung
 - Hüftkapsel-Traktions-Mobilisierung
 - Iliopsoas-Faszien-Release
 - Piriformis-Release (wenn nötig)
 
-**4. Heimübungs-Programm (5 Min):**
+**4. Heimübungs-Programm:**
 - Individuell angepasste Übungen
 - Video-Anleitung per Mail
 - Trainingsplan (Kraft + Dehnung)

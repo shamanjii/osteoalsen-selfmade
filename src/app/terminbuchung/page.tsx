@@ -3,13 +3,13 @@ import TerminbuchungPage from './components/TerminbuchungPage';
 
 export const metadata: Metadata = {
   title: 'Termin buchen - Osteopathie Hamburg | Joshua Alsen',
-  description: 'Termin buchen ✓ VFO-zertifizierter Osteopath ✓ Termine oft binnen 48h ✓ 2 Standorte: Rotherbaum & Eimsbüttel ✓ 60 Min. Behandlung ✓ Kassenzuschuss möglich ⭐ Jetzt online buchen!',
+  description: 'Termin buchen ✓ VFO-zertifizierter Osteopath ✓ Termine oft binnen 48h ✓ 2 Standorte: Rotherbaum & Eimsbüttel ✓ 45-60 Min. Behandlung ✓ Kassenzuschuss möglich ⭐ Jetzt online buchen!',
   keywords: 'Osteopathie Termin Hamburg, Osteopath Terminbuchung, Joshua Alsen Termin, Osteopathie Hamburg buchen, Heilpraktiker Termin, Rotherbaum, Eimsbüttel',
   authors: [{ name: 'Joshua Alsen' }],
   alternates: { canonical: '/terminbuchung/' },
   openGraph: {
     title: 'Termin buchen - Osteopathie Hamburg | Joshua Alsen',
-    description: 'Termin buchen ✓ VFO-zertifizierter Osteopath ✓ Termine oft binnen 48h ✓ 2 Standorte: Rotherbaum & Eimsbüttel ✓ 60 Min. Behandlung ✓ Kassenzuschuss möglich ⭐ Jetzt online buchen!',
+    description: 'Termin buchen ✓ VFO-zertifizierter Osteopath ✓ Termine oft binnen 48h ✓ 2 Standorte: Rotherbaum & Eimsbüttel ✓ 45-60 Min. Behandlung ✓ Kassenzuschuss möglich ⭐ Jetzt online buchen!',
     type: 'website',
     locale: 'de_DE',
   },

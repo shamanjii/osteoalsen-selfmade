@@ -50,7 +50,7 @@ export default function VerdauungPage() {
         faqs={[
           {
             question: "Was kostet eine Behandlung bei Verdauungsbeschwerden?",
-            answer: "Eine osteopathische Behandlungssitzung kostet 150 Euro und dauert etwa 50-60 Minuten. Bei funktionellen Verdauungsbeschwerden empfehle ich in der Regel 4-6 Sitzungen im Abstand von 2-3 Wochen. Viele private Krankenversicherungen und Zusatzversicherungen übernehmen einen Teil der Kosten. Informieren Sie sich vorab bei Ihrer Versicherung über die Erstattungsmöglichkeiten."
+            answer: "Eine osteopathische Behandlungssitzung kostet 150 Euro und dauert 45-60 Minuten. Bei funktionellen Verdauungsbeschwerden empfehle ich in der Regel 4-6 Sitzungen im Abstand von 2-3 Wochen. Viele private Krankenversicherungen und Zusatzversicherungen übernehmen einen Teil der Kosten. Informieren Sie sich vorab bei Ihrer Versicherung über die Erstattungsmöglichkeiten."
           },
           {
             question: "Wie viele Sitzungen sind nötig?",

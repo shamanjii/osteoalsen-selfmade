@@ -692,7 +692,7 @@ Ich kombiniere osteopathische Behandlung mit **Bewegungsberatung**, **Ernährung
 In meiner Praxis behandle ich [Arthrose und Gelenkbeschwerden](/behandlungen/arthrose-gelenkbeschwerden/) mit einem ganzheitlichen, evidenzbasierten Ansatz.
 
 **Was Sie erwarten können:**
-- ✅ **Ausführliche Erstanamnese** (60 Min.): gemeinsam nach möglichen Ursachen-Zusammenhängen schauen
+- ✅ **Ausführlicher Ersttermin** (45-60 Min.): gemeinsam nach möglichen Ursachen-Zusammenhängen schauen
 - ✅ **Individuelle Behandlung**: Keine Standard-Protokolle, sondern auf Sie abgestimmt
 - ✅ **Eigenübungs-Programm**: Sie bleiben aktiv zwischen Terminen
 - ✅ **Evidenzbasierter Ansatz**: Moderne Osteopathie auf wissenschaftlicher Basis

@@ -52,12 +52,12 @@ export default function WasIstOsteopathiePage() {
           {
             question: "Was kostet eine osteopathische Behandlung?",
             answer:
-              "Eine osteopathische Behandlung kostet in der Regel zwischen 80 und 150 Euro pro Sitzung. Die Kosten variieren je nach Behandlungsdauer (meist 45-60 Minuten) und Praxisstandort. Viele private Krankenversicherungen übernehmen die Kosten vollständig. Auch zahlreiche gesetzliche Krankenkassen wie TK, Barmer, DAK und AOK bezuschussen osteopathische Behandlungen mit 30-60 Euro pro Sitzung. Informieren Sie sich bei Ihrer Krankenkasse über die genauen Erstattungsmodalitäten.",
+              "Eine osteopathische Behandlung kostet in meiner Praxis 150 Euro und dauert 45-60 Minuten. Der Preis gilt für Erst- und Folgebehandlungen. Viele private Krankenversicherungen übernehmen die Kosten vollständig. Auch zahlreiche gesetzliche Krankenkassen wie TK, Barmer, DAK und AOK bezuschussen osteopathische Behandlungen mit 30-60 Euro pro Sitzung. Informieren Sie sich bei Ihrer Krankenkasse über die genauen Erstattungsmodalitäten.",
           },
           {
             question: "Wie läuft die erste Behandlung ab?",
             answer:
-              "Die Erstbehandlung dauert etwa 60 Minuten und beginnt mit einer ausführlichen Anamnese: Ich erfrage Ihre aktuellen Beschwerden, Krankengeschichte, Lebensgewohnheiten und Erwartungen. Anschließend folgt eine körperliche Untersuchung, bei der ich Ihren gesamten Körper auf Blockaden, Spannungsmuster und Bewegungseinschränkungen untersuche. Danach beginnt die osteopathische Behandlung mit sanften manuellen Techniken. Am Ende besprechen wir die Befunde und erstellen einen individuellen Behandlungsplan.",
+              "Die Erstbehandlung dauert 45-60 Minuten und beginnt mit einer ausführlichen Anamnese: Ich erfrage Ihre aktuellen Beschwerden, Krankengeschichte, Lebensgewohnheiten und Erwartungen. Anschließend folgt eine körperliche Untersuchung, bei der ich Ihren gesamten Körper auf Blockaden, Spannungsmuster und Bewegungseinschränkungen untersuche. Danach beginnt die osteopathische Behandlung mit sanften manuellen Techniken. Am Ende besprechen wir die Befunde und erstellen einen individuellen Behandlungsplan.",
           },
           {
             question: "Wie viele Behandlungen brauche ich?",
@@ -598,12 +598,12 @@ export default function WasIstOsteopathiePage() {
                   3
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-semibold text-slate-900 mb-2 font-epilogue">Osteopathische Behandlung (30-35 Min.)</h3>
+                  <h3 className="text-xl font-semibold text-slate-900 mb-2 font-epilogue">Osteopathische Behandlung (25-30 Min.)</h3>
                   <p className="text-slate-700 leading-normal mb-3">
                     Die Behandlung erfolgt mit sanften manuellen Techniken. Je nach Befund kombiniere ich parietale, viszerale und craniosacrale Methoden. Die Techniken sind meist schmerzfrei und werden individuell an Sie angepasst. Während der Behandlung aktiviere ich die Selbstheilungskräfte Ihres Körpers und löse Blockaden.
                   </p>
                   <p className="text-slate-700 leading-normal">
-                    <strong>Dauer einer Behandlung:</strong> Erstbehandlung ca. 60 Minuten, Folgebehandlungen 45-50 Minuten.
+                    <strong>Dauer einer Behandlung:</strong> Alle Termine dauern 45-60 Minuten.
                   </p>
                 </div>
               </div>
@@ -815,19 +815,19 @@ export default function WasIstOsteopathiePage() {
               </p>
 
               <div className="bg-slate-50 border-2 border-slate-200 rounded-xl p-6">
-                <h3 className="text-xl font-semibold text-slate-900 mb-4 font-epilogue">Typische Kosten pro Sitzung</h3>
+                <h3 className="text-xl font-semibold text-slate-900 mb-4 font-epilogue">Kosten pro Sitzung in meiner Praxis</h3>
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
-                    <p className="font-semibold text-slate-900 mb-2">Erstbehandlung (60 Min.):</p>
-                    <p className="text-2xl font-bold text-slate-900">100-150 €</p>
+                    <p className="font-semibold text-slate-900 mb-2">Erstbehandlung (45-60 Min.):</p>
+                    <p className="text-2xl font-bold text-slate-900">150 €</p>
                   </div>
                   <div>
-                    <p className="font-semibold text-slate-900 mb-2">Folgebehandlung (45-50 Min.):</p>
-                    <p className="text-2xl font-bold text-slate-900">80-120 €</p>
+                    <p className="font-semibold text-slate-900 mb-2">Folgebehandlung (45-60 Min.):</p>
+                    <p className="text-2xl font-bold text-slate-900">150 €</p>
                   </div>
                 </div>
                 <p className="text-sm mt-4">
-                  Die Preise in Großstädten wie Hamburg liegen meist im oberen Bereich. Qualität und fundierte Ausbildung rechtfertigen die Kosten.
+                  Der Preis ist für Erst- und Folgebehandlungen gleich.
                 </p>
               </div>
 
@@ -918,7 +918,7 @@ export default function WasIstOsteopathiePage() {
                   <span className="text-slate-400 group-open:rotate-180 transition-transform duration-300 flex-shrink-0">▼</span>
                 </summary>
                 <p className="mt-4 text-slate-700 leading-normal pl-11">
-                  Eine osteopathische Behandlung kostet in der Regel zwischen 80 und 150 Euro pro Sitzung. Die Kosten variieren je nach Behandlungsdauer (meist 45-60 Minuten) und Praxisstandort. Viele private Krankenversicherungen übernehmen die Kosten vollständig. Auch zahlreiche gesetzliche Krankenkassen wie TK, Barmer, DAK und AOK bezuschussen osteopathische Behandlungen mit 30-60 Euro pro Sitzung. Informieren Sie sich bei Ihrer Krankenkasse über die genauen Erstattungsmodalitäten.
+                  Eine osteopathische Behandlung kostet in meiner Praxis 150 Euro und dauert 45-60 Minuten. Der Preis gilt für Erst- und Folgebehandlungen. Viele private Krankenversicherungen übernehmen die Kosten vollständig. Auch zahlreiche gesetzliche Krankenkassen wie TK, Barmer, DAK und AOK bezuschussen osteopathische Behandlungen mit 30-60 Euro pro Sitzung. Informieren Sie sich bei Ihrer Krankenkasse über die genauen Erstattungsmodalitäten.
                 </p>
               </details>
 
@@ -931,7 +931,7 @@ export default function WasIstOsteopathiePage() {
                   <span className="text-slate-400 group-open:rotate-180 transition-transform duration-300 flex-shrink-0">▼</span>
                 </summary>
                 <p className="mt-4 text-slate-700 leading-normal pl-11">
-                  Die Erstbehandlung dauert etwa 60 Minuten und beginnt mit einer ausführlichen Anamnese: Ich erfrage Ihre aktuellen Beschwerden, Krankengeschichte, Lebensgewohnheiten und Erwartungen. Anschließend folgt eine körperliche Untersuchung, bei der ich Ihren gesamten Körper auf Blockaden, Spannungsmuster und Bewegungseinschränkungen untersuche. Danach beginnt die osteopathische Behandlung mit sanften manuellen Techniken. Am Ende besprechen wir die Befunde und erstellen einen individuellen Behandlungsplan.
+                  Die Erstbehandlung dauert 45-60 Minuten und beginnt mit einer ausführlichen Anamnese: Ich erfrage Ihre aktuellen Beschwerden, Krankengeschichte, Lebensgewohnheiten und Erwartungen. Anschließend folgt eine körperliche Untersuchung, bei der ich Ihren gesamten Körper auf Blockaden, Spannungsmuster und Bewegungseinschränkungen untersuche. Danach beginnt die osteopathische Behandlung mit sanften manuellen Techniken. Am Ende besprechen wir die Befunde und erstellen einen individuellen Behandlungsplan.
                 </p>
               </details>
 

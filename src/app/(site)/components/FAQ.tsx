@@ -16,7 +16,7 @@ const faqs = [
         id: 2,
         question: "Was kostet eine osteopathische Behandlung in Hamburg?",
         answer: `<p>Eine osteopathische Behandlung kostet in Hamburg durchschnittlich 100-180€. Die Behandlung dauert 45-60 Minuten und beinhaltet Anamnese, Untersuchung, osteopathische Behandlung und Nachbesprechung.</p>
-        <p>In meiner Praxis zahlen Sie 150€ für 60 Minuten intensive Behandlung nach Gebührenverordnung für Heilpraktiker.</p>`
+        <p>In meiner Praxis zahlen Sie 150€ für 45-60 Minuten intensive Behandlung nach Gebührenverordnung für Heilpraktiker.</p>`
     },
     {
         id: 3,

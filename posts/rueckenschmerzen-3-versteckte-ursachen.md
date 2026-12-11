@@ -298,7 +298,7 @@ Osteopathie kann besonders helfen, wenn Sie:
 
 ### Option 1: Online-Terminbuchung (empfohlen)
 
-Buchen Sie Ihren **Ersttermin** (60 Min) bequem online. Freie Termine in Hamburg sind in der Regel binnen 24–48 Stunden verfügbar.
+Buchen Sie Ihren **Ersttermin** (45-60 Min) bequem online. Freie Termine in Hamburg sind in der Regel binnen 24–48 Stunden verfügbar.
 
 [→ Jetzt Termin online buchen](/terminbuchung/)
 

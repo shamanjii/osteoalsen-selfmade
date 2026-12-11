@@ -515,7 +515,7 @@ export default function KopfschmerzenPage() {
                       Sanfte osteopathische Behandlung
                     </h3>
                     <p className="text-slate-700">
-                      Mit sehr sanften, manuellen Techniken behandle ich die identifizierten Problembereiche. Die Behandlung kombiniert craniosacrale, parietale und viszerale Techniken (siehe oben im Detail). Die Behandlung ist entspannend und schmerzfrei – viele Patienten schlafen während der craniosacralen Arbeit ein. Je nach Befund liegt der Schwerpunkt auf Schädel, Nacken, Kiefer oder Nervensystem. Die Erstbehandlung dauert etwa 60 Minuten.
+                      Mit sehr sanften, manuellen Techniken behandle ich die identifizierten Problembereiche. Die Behandlung kombiniert craniosacrale, parietale und viszerale Techniken (siehe oben im Detail). Die Behandlung ist entspannend und schmerzfrei – viele Patienten schlafen während der craniosacralen Arbeit ein. Je nach Befund liegt der Schwerpunkt auf Schädel, Nacken, Kiefer oder Nervensystem. Die Erstbehandlung dauert 45-60 Minuten.
                     </p>
                   </div>
                 </div>

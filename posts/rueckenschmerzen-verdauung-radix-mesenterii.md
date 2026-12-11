@@ -390,7 +390,7 @@ Bei fachgerechter Anwendung sind Nebenwirkungen **selten und mild**:
 
 ### Option 1: Online-Terminbuchung (empfohlen)
 
-Buchen Sie Ihren **Ersttermin für viszerale Osteopathie** (60-75 Min) online.
+Buchen Sie Ihren **Ersttermin für viszerale Osteopathie** (45-60 Min) online.
 
 [→ Jetzt Termin online buchen – Darm-Rücken-Beschwerden](/terminbuchung/)
 

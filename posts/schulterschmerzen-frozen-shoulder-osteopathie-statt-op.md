@@ -449,16 +449,16 @@ Der osteopathische Ansatz arbeitet daher nicht nur am Gelenk selbst, sondern an 
 
 ## Was Sie in meiner Praxis erwartet (Schulterschmerz-Behandlung)
 
-### Ersttermin (75 Minuten)
+### Ersttermin (45-60 Minuten)
 
-**1. Schulter-spezifische Anamnese (20 Min):**
+**1. Schulter-spezifische Anamnese:**
 - Schmerzcharakter, Beginn, Verlauf
 - MRT-/Röntgen-Befunde (bitte mitbringen!)
 - Diagnosen (Impingement, Frozen Shoulder, Riss?)
 - Bisherige Behandlungen (Physiotherapie, Kortison, OP-Empfehlung?)
 - Beruf, Sport, Alltagseinschränkungen
 
-**2. Osteopathische Untersuchung (25 Min):**
+**2. Osteopathische Untersuchung:**
 - **Beweglichkeitstest:** ROM-Messung alle Richtungen
 - **Spezial-Tests:** Impingement-Tests, Rotatorenmanschetten-Tests
 - **BWS-Check:** Rotation, Extension (oft DER Befund!)
@@ -467,13 +467,13 @@ Der osteopathische Ansatz arbeitet daher nicht nur am Gelenk selbst, sondern an 
 - **Schulterblatt:** Scapula-Dyskinesie? Muskel-Balance?
 - **Faszien-Palpation:** Pectoralis, Subscapularis, Latissimus
 
-**3. Behandlung (25 Min):**
+**3. Behandlung:**
 - BWS-/Rippen-Mobilisierung (Priorität!)
 - Faszien-Release (Pectoralis minor, Subscapularis)
 - Schultergelenk-Mobilisation (sanft!)
 - Muskel-Aktivierung (Serratus, unterer Trapezius)
 
-**4. Heimübungs-Programm (5 Min):**
+**4. Heimübungs-Programm:**
 - Individuell angepasste Übungen
 - Video-Anleitung per Mail
 - Dos & Don'ts (Was verschlimmert Schulterschmerzen?)

@@ -276,7 +276,7 @@ Dehnung der Organbänder und des Mesenteriums, um Verwachsungen zu lösen und Be
 
 **Typischer Ablauf einer osteopathischen Sitzung mit viszeralem Schwerpunkt:**
 
-Eine osteopathische Behandlung dauert in der Regel 50-60 Minuten. Wenn viszerale Techniken im Fokus stehen, gliedert sich die Sitzung typischerweise wie folgt:
+Eine osteopathische Behandlung dauert in der Regel 45-60 Minuten. Wenn viszerale Techniken im Fokus stehen, gliedert sich die Sitzung typischerweise wie folgt:
 
 - **Anamnese (10 Minuten):** Wir besprechen Ihre Beschwerden, Vorerkrankungen, Operationen, Essgewohnheiten, Stress-Level.
 - **Ganzheitliche Untersuchung (10 Minuten):** Listening, Mobilitätstests der Organe, Palpation – aber auch Beurteilung von Wirbelsäule, Becken und cranio-sacralem System.
