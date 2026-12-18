@@ -3,6 +3,13 @@
 import Link from "next/link";
 import { PhoneLink, EmailLink } from '@/components/TrackableLink';
 
+// Button-Code aus den Lucar-Einstellungen (lucar-app #1503), unverändert bis auf
+// ref=website: damit zählt Lucar Buchungen darüber als „über die Website“.
+const LUCAR_BUTTON_CODE = `<div style="display:inline-block; text-align:center;">
+<a href="https://lucar.app/booking/osteopathie-alsen?ref=website-footer" style="display:inline-block; padding:12px 20px; border-radius:10px; background:#5C7A6A; color:#ffffff; font-weight:600; text-decoration:none;">Termin online buchen</a>
+<p style="margin:8px 0 0; font-size:12px; color:#9ca3af; text-align:center;"><a href="https://lucar.app/?utm_source=praxis-buchung&utm_medium=referral&utm_campaign=buchungsseite-hinweis&utm_content=button" style="color:inherit;">Online-Buchung mit lucar</a></p>
+</div>`;
+
 export default function SiteFooter() {
     return (
         <footer className="border-t border-slate-200 bg-slate-50">
@@ -154,6 +161,7 @@ export default function SiteFooter() {
                                 </EmailLink>
                             </li>
                         </ul>
+                        <div className="mt-5" dangerouslySetInnerHTML={{ __html: LUCAR_BUTTON_CODE }} />
                     </div>
 
                     {/* Standorte */}
