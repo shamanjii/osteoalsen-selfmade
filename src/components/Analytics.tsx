@@ -64,15 +64,15 @@ export default function Analytics() {
   return (
     <>
       {open && (
-        <div className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-w-3xl rounded-2xl border border-slate-300 bg-white p-5 shadow-2xl sm:p-6" role="dialog" aria-label="Datenschutz-Einstellungen">
-          <p className="font-epilogue text-lg font-semibold text-slate-900">Reichweitenmessung erlauben?</p>
-          <p className="mt-2 text-sm leading-6 text-slate-700">
-            Mit Ihrer Einwilligung messen wir über PostHog, welche Seiten und Quellen zu einer Terminbuchung führen. Wir erfassen dabei keine Angaben aus dem Buchungsformular, Beschwerden, Namen oder Kontaktdaten. Sie können Ihre Auswahl jederzeit ändern.{' '}
-            <Link href="/datenschutz/" className="underline">Mehr erfahren</Link>
+        <div className="fixed inset-x-3 bottom-3 z-[100] rounded-2xl border border-slate-200 bg-white p-4 shadow-xl sm:inset-x-auto sm:left-4 sm:bottom-4 sm:max-w-sm sm:p-5" role="dialog" aria-label="Datenschutz-Einstellungen">
+          <p className="font-epilogue text-base font-semibold text-slate-900">Ihre Privatsphäre ist uns wichtig</p>
+          <p className="mt-1.5 text-sm leading-relaxed text-slate-600 hyphens-manual">
+            Wir möchten verstehen, wie Patientinnen und Patienten zu uns finden. Mit Ihrem Einverständnis zählen wir dafür Seitenaufrufe, ohne Nutzerprofil und ohne Ihre IP-Adresse zu speichern, auf Servern in Frankfurt. Angaben aus der Terminbuchung werden nie erfasst.{' '}
+            <Link href="/datenschutz/" className="underline underline-offset-2 hover:text-slate-900">Datenschutz</Link>
           </p>
-          <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:justify-end">
-            <button type="button" onClick={() => choose('denied')} className="rounded-lg border border-slate-400 px-5 py-3 font-medium text-slate-800 hover:bg-slate-100">Ablehnen</button>
-            <button type="button" onClick={() => choose('granted')} className="rounded-lg bg-slate-900 px-5 py-3 font-medium text-white hover:bg-slate-700">Analyse erlauben</button>
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            <button type="button" onClick={() => choose('denied')} className="rounded-lg border border-slate-300 px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50">Ablehnen</button>
+            <button type="button" onClick={() => choose('granted')} className="rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-slate-700">Einverstanden</button>
           </div>
         </div>
       )}
