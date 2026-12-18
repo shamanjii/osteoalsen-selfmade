@@ -43,3 +43,6 @@ next-env.d.ts
 
 /src/generated/prisma
 credentials/
+
+# Interne Berichte (Lageberichte, Zahlen) - nie ins oeffentliche Repo
+/docs/intern/
