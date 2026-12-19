@@ -129,7 +129,7 @@ export default function BookingIframe() {
       <p className="mt-2 text-center text-xs text-slate-400">
         <a
           href="https://lucar.app/?utm_source=praxis-buchung&utm_medium=referral&utm_campaign=buchungsseite-hinweis&utm_content=einbaucode"
-          className="hover:text-slate-600 hover:underline underline-offset-2"
+          className="text-inherit no-underline"
         >
           Online-Buchung mit lucar
         </a>
